@@ -47,11 +47,13 @@ class RawShowtime:
     booking_url: str | None = None
 
 
-class ChainScraper(Protocol):
+class ChainInfo(Protocol):
     name: str
     slug: str
     website: str
 
+
+class ChainScraper(ChainInfo, Protocol):
     def __enter__(self) -> Self: ...
     def __exit__(self, *exc: object) -> None: ...
 

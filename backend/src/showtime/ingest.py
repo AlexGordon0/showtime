@@ -5,13 +5,11 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from showtime.models import Chain, Cinema, Film, Showtime
-from showtime.scrapers.base import ChainScraper, RawCinema, RawFilm, RawShowtime
+from showtime.scrapers.base import ChainInfo, RawCinema, RawFilm, RawShowtime
 
 
-def upsert_chain(session: Session, scraper: ChainScraper) -> int:
-    stmt = insert(Chain).values(
-        slug=scraper.slug, name=scraper.name, website=scraper.website
-    )
+def upsert_chain(session: Session, chain: ChainInfo) -> int:
+    stmt = insert(Chain).values(slug=chain.slug, name=chain.name, website=chain.website)
     stmt_conflict = stmt.on_conflict_do_update(
         index_elements=[Chain.slug],
         set_={
