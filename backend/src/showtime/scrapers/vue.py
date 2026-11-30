@@ -27,7 +27,7 @@ class VueClient:
     slug = "vue"
     website = BASE_URL
 
-    def __init__(self) -> None:
+    def __init__(self, transport: httpx.BaseTransport | None = None) -> None:
         self._http = httpx.Client(
             base_url=BASE_URL,
             headers={
@@ -36,6 +36,7 @@ class VueClient:
             },
             timeout=20,
             follow_redirects=True,
+            transport=transport,
         )
         self._token: str | None = None
         self._last_request_at: float | None = None
