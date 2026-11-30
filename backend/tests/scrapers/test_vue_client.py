@@ -127,9 +127,11 @@ def test_always_401_raises_scraper_error() -> None:
             return homepage()
         return httpx.Response(401)
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError):
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError),
+    ):
+        client.fetch_cinemas()
 
     assert seen == ["/", CINEMAS_PATH, "/", CINEMAS_PATH]
 
@@ -140,9 +142,11 @@ def test_500_raises_scraper_error() -> None:
             return homepage()
         return httpx.Response(500)
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError, match="500"):
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError, match="500"),
+    ):
+        client.fetch_cinemas()
 
 
 def test_network_error_raises_scraper_error() -> None:
@@ -151,9 +155,11 @@ def test_network_error_raises_scraper_error() -> None:
             return homepage()
         raise httpx.ConnectTimeout("boom", request=request)
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError) as e_info:
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError) as e_info,
+    ):
+        client.fetch_cinemas()
 
     assert isinstance(e_info.value.__cause__, httpx.ConnectTimeout)
 
@@ -167,9 +173,11 @@ def test_no_cookie_raises_scraper_error() -> None:
             return httpx.Response(200)
         return httpx.Response(401)
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError, match="microservicesToken"):
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError, match="microservicesToken"),
+    ):
+        client.fetch_cinemas()
 
     assert seen == ["/"]
 
@@ -180,9 +188,11 @@ def test_not_json_response_raises_scraper_error() -> None:
             return homepage()
         return httpx.Response(200, text="<html>")
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError, match="JSON"):
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError, match="JSON"),
+    ):
+        client.fetch_cinemas()
 
 
 def test_response_code_not_zero_raises_scraper_error() -> None:
@@ -193,9 +203,11 @@ def test_response_code_not_zero_raises_scraper_error() -> None:
             200, json={"responseCode": 1, "errorMessage": "Cinema not found"}
         )
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError, match="Cinema not found"):
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError, match="Cinema not found"),
+    ):
+        client.fetch_cinemas()
 
 
 def test_malformed_response_raises_scraper_error() -> None:
@@ -204,6 +216,8 @@ def test_malformed_response_raises_scraper_error() -> None:
             return homepage()
         return httpx.Response(200, json={"responseCode": 0})
 
-    with VueClient(transport=httpx.MockTransport(handler)) as client:
-        with pytest.raises(ScraperError, match="unexpected response shape"):
-            client.fetch_cinemas()
+    with (
+        VueClient(transport=httpx.MockTransport(handler)) as client,
+        pytest.raises(ScraperError, match="unexpected response shape"),
+    ):
+        client.fetch_cinemas()

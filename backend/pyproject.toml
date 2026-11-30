@@ -13,6 +13,9 @@ dependencies = [
   "sqlalchemy>=2",
 ]
 
+[project.scripts]
+showtime-scrape = "showtime.scrape:main"
+
 [dependency-groups]
 dev = [
   "mypy>=2.4.1",
