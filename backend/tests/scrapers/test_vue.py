@@ -3,7 +3,13 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from showtime.scrapers.base import RawCinema, RawFilm, RawShowtime
-from showtime.scrapers.vue import LONDON, _certificate, parse_cinemas, parse_showtimes
+from showtime.scrapers.vue import (
+    LONDON,
+    _certificate,
+    _parse_film,
+    parse_cinemas,
+    parse_showtimes,
+)
 
 FIXTURES: Path = Path(__file__).resolve().parent.parent / "fixtures"
 CINEMAS_JSON = json.loads((FIXTURES / "vue" / "cinemas.json").read_text())
@@ -130,3 +136,16 @@ def test_certificate_parsing() -> None:
     assert _certificate("12a") == "12A"
     assert _certificate("12A") == "12A"
     assert _certificate("18") == "18"
+
+
+def test_film_title_whitespace_is_stripped() -> None:
+    # Real Vue data (2026-12-12) had "Jumanji: Open World " with a trailing space,
+    # which exact-title matching would treat as a different film.
+    data = {
+        "filmTitle": "  Jumanji: Open World ",
+        "runningTime": 120,
+        "isDurationUnknown": False,
+        "certificate": {"name": "12a"},
+        "posterImageSrc": "https://example.com/poster.jpg",
+    }
+    assert _parse_film(data).title == "Jumanji: Open World"

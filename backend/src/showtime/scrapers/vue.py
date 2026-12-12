@@ -147,7 +147,7 @@ def parse_showtimes(data: dict[str, Any]) -> list[RawShowtime]:
 
 def _parse_film(data: dict[str, Any]) -> RawFilm:
     return RawFilm(
-        title=data["filmTitle"],
+        title=data["filmTitle"].strip(),
         runtime_minutes=_runtime(data),
         certificate=_certificate(data["certificate"]["name"]),
         poster_url=data["posterImageSrc"],

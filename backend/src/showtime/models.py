@@ -10,7 +10,7 @@ from sqlalchemy import (
     func,
 )
 from sqlalchemy.dialects.postgresql import ARRAY
-from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
 
 class Base(DeclarativeBase):
@@ -46,6 +46,7 @@ class Cinema(Base):
     postcode: Mapped[str | None]
     latitude: Mapped[float | None]
     longitude: Mapped[float | None]
+    chain: Mapped["Chain"] = relationship(lazy="raise")
 
 
 class Film(Base):
@@ -75,3 +76,5 @@ class Showtime(Base):
     scraped_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now()
     )
+    cinema: Mapped["Cinema"] = relationship(lazy="raise")
+    film: Mapped["Film"] = relationship(lazy="raise")
