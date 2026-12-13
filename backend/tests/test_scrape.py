@@ -1,7 +1,6 @@
 from collections.abc import Callable
 from datetime import datetime
 from typing import Self
-from zoneinfo import ZoneInfo
 
 import pytest
 from sqlalchemy import func, select
@@ -12,8 +11,7 @@ from showtime.models import Chain, Cinema, Showtime
 from showtime.scrape import UnknownCinemaError, main, run
 from showtime.scrapers import SCRAPERS
 from showtime.scrapers.base import RawCinema, RawFilm, RawShowtime, ScraperError
-
-LONDON = ZoneInfo("Europe/London")
+from showtime.timeutil import LONDON
 
 CINEMAS = [
     RawCinema(external_id="c1", name="Cinema One"),

@@ -2,7 +2,6 @@ import time
 from datetime import datetime
 from json import JSONDecodeError
 from typing import Any, Self
-from zoneinfo import ZoneInfo
 
 import httpx
 
@@ -13,13 +12,12 @@ from showtime.scrapers.base import (
     RawShowtime,
     ScraperError,
 )
+from showtime.timeutil import LONDON
 
 MIN_REQUEST_INTERVAL = 1.0  # seconds
 
 BASE_URL = "https://www.myvue.com"
 CINEMAS_PATH = "/api/microservice/showings/cinemas"
-
-LONDON = ZoneInfo("Europe/London")
 
 
 class VueClient:

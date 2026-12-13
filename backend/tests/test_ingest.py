@@ -1,7 +1,6 @@
 import dataclasses
 from datetime import datetime
 from typing import Any
-from zoneinfo import ZoneInfo
 
 import pytest
 from sqlalchemy import func, select
@@ -10,8 +9,7 @@ from sqlalchemy.orm import Session
 from showtime.ingest import upsert_chain, upsert_cinemas, upsert_showtimes
 from showtime.models import Cinema, Film, Showtime
 from showtime.scrapers.base import RawCinema, RawFilm, RawShowtime
-
-LONDON = ZoneInfo("Europe/London")
+from showtime.timeutil import LONDON
 
 
 class FakeChain:

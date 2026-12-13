@@ -4,12 +4,12 @@ from pathlib import Path
 
 from showtime.scrapers.base import RawCinema, RawFilm, RawShowtime
 from showtime.scrapers.vue import (
-    LONDON,
     _certificate,
     _parse_film,
     parse_cinemas,
     parse_showtimes,
 )
+from showtime.timeutil import LONDON
 
 FIXTURES: Path = Path(__file__).resolve().parent.parent / "fixtures"
 CINEMAS_JSON = json.loads((FIXTURES / "vue" / "cinemas.json").read_text())
