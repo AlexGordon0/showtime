@@ -13,3 +13,15 @@ const hhmm = new Intl.DateTimeFormat("en-GB", {
 export function formatTime(iso: string): string {
   return hhmm.format(new Date(iso));
 }
+
+export function formatRuntime(runtime: number): string {
+  const hours = Math.floor(runtime / 60);
+  const minutes = runtime % 60;
+  if (hours === 0) {
+    return `${minutes}m`;
+  }
+  if (minutes === 0) {
+    return `${hours}h`;
+  }
+  return `${hours}h${minutes}m`;
+}

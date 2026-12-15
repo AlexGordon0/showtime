@@ -1,4 +1,4 @@
-import { useQuery } from "@tanstack/react-query";
+import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { api } from "./client";
 
 export function useCinemas() {
@@ -37,5 +37,6 @@ export function useShowtimes(date: string, cinemaIds: number[]) {
       return data;
     },
     enabled: ids.length > 0,
+    placeholderData: keepPreviousData,
   });
 }

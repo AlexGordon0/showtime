@@ -3,6 +3,7 @@ import { useCinemas } from "./api/queries";
 import { todayInLondon } from "./lib/time";
 import { DatePicker } from "./components/DatePicker";
 import { CinemaPicker } from "./components/CinemaPicker";
+import { ShowtimeList } from "./components/ShowtimeList";
 
 function App() {
   const cinemas = useCinemas();
@@ -16,13 +17,17 @@ function App() {
   return (
     <>
       <h1>Showtime</h1>
-      <DatePicker value={date} onChange={setDate} />
-      <CinemaPicker
-        cinemas={cinemas.data}
-        selected={cinemaIds}
-        onChange={setCinemaIds}
-      />
-      {JSON.stringify(cinemaIds)}
+      <div>
+        <DatePicker value={date} onChange={setDate} />
+      </div>
+      <div>
+        <CinemaPicker
+          cinemas={cinemas.data}
+          selected={cinemaIds}
+          onChange={setCinemaIds}
+        />
+      </div>
+      <ShowtimeList date={date} cinemaIds={cinemaIds} />
     </>
   );
 }
