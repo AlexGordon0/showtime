@@ -24,16 +24,17 @@ export function CinemaPicker({ cinemas, selected, onChange }: Props) {
   return (
     <>
       <label>
-        Cinemas:
+        Cinemas:{" "}
         <input
           type="search"
           placeholder="Search..."
+          value={search}
           onChange={(e) => setSearch(e.target.value)}
         />
       </label>
       {visible.map((c) => (
-        <div>
-          <label key={c.id}>
+        <div key={c.id}>
+          <label>
             <input
               type="checkbox"
               checked={selected.includes(c.id)}
