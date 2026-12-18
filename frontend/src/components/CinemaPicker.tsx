@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useId } from "react";
 import type { Cinema } from "../api/types";
 
 type Props = {
@@ -8,6 +8,7 @@ type Props = {
 };
 
 export function CinemaPicker({ cinemas, selected, onChange }: Props) {
+  const searchId = useId();
   const [search, setSearch] = useState("");
   const visible = cinemas.filter((c) =>
     c.name.toLowerCase().includes(search.toLowerCase()),
@@ -23,29 +24,31 @@ export function CinemaPicker({ cinemas, selected, onChange }: Props) {
 
   return (
     <div className="space-y-2">
-      <label className="block">
-        <span className="mb-1 block text-sm font-medium">Cinemas</span>
-        <input
-          type="search"
-          placeholder="Search..."
-          className="w-full rounded border border-slate-300 bg-white px-2 py-1"
-          value={search}
-          onChange={(e) => setSearch(e.target.value)}
-        />
-      </label>
-
-      {selected.length > 0 && (
-        <p className="flex items-center justify-between text-sm text-slate-500">
-          {selected.length} selected
-          <button
-            type="button"
-            onClick={() => onChange([])}
-            className="cursor-pointer underline hover:text-slate-900"
-          >
-            Clear
-          </button>
-        </p>
-      )}
+      <div className="flex items-baseline justify-between">
+        <label htmlFor={searchId} className="text-sm font-medium">
+          Cinemas
+        </label>
+        {selected.length > 0 && (
+          <span className="text-sm text-slate-500">
+            {selected.length} selected ·{" "}
+            <button
+              type="button"
+              onClick={() => onChange([])}
+              className="cursor-pointer underline hover:text-slate-900"
+            >
+              Clear
+            </button>
+          </span>
+        )}
+      </div>
+      <input
+        id={searchId}
+        type="search"
+        placeholder="Search..."
+        className="w-full rounded border border-slate-300 bg-white px-2 py-1"
+        value={search}
+        onChange={(e) => setSearch(e.target.value)}
+      />
 
       <ul className="max-h-80 space-y-1 overflow-y-auto rounded border border-slate-300 bg-white p-2">
         {visible.map((c) => (
