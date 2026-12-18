@@ -10,23 +10,33 @@ type Props = { date: string; cinemaIds: number[] };
 export function ShowtimeList({ date, cinemaIds }: Props) {
   const showtimes = useShowtimes(date, cinemaIds);
 
-  if (cinemaIds.length === 0) return <p>Pick at least one cinema.</p>;
-  if (showtimes.isPending) return <p>Loading...</p>;
+  if (cinemaIds.length === 0)
+    return <p className="text-slate-500">Pick at least one cinema.</p>;
+  if (showtimes.isPending) return <p className="text-slate-500">Loading...</p>;
   if (showtimes.isError)
     return (
-      <p>
+      <div className="rounded border border-red-200 bg-red-50 p-3 text-red-800">
         Couldn't load showtimes.{" "}
-        <button onClick={() => showtimes.refetch()}>Try again</button>
-      </p>
+        <button
+          type="button"
+          onClick={() => showtimes.refetch()}
+          className="cursor-pointer font-medium underline"
+        >
+          Try again
+        </button>
+      </div>
     );
-  if (showtimes.data.length === 0) return <p>No showings on this date.</p>;
+  if (showtimes.data.length === 0)
+    return <p className="text-slate-500">No showings on this date.</p>;
 
   const groups = groupByFilm(showtimes.data);
 
   return (
-    <section style={{ opacity: showtimes.isPlaceholderData ? 0.5 : 1 }}>
+    <section
+      className={`space-y-4 transition-opacity ${showtimes.isPlaceholderData ? "opacity-50" : ""}`}
+    >
       {showtimes.data.length >= SHOWTIME_LIMIT && (
-        <p>
+        <p className="rounded border border-amber-200 bg-amber-50 p-3 text-sm text-amber-900">
           Only the first {SHOWTIME_LIMIT} showings are shown. Select fewer
           cinemas.
         </p>

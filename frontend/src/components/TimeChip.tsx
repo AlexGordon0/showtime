@@ -11,13 +11,19 @@ const FORMAT_LABELS: Record<Format, string> = {
 
 export function TimeChip({ showtime: s }: { showtime: Showtime }) {
   const time = formatTime(s.starts_at);
+
+  const base =
+    "inline-flex items-center gap-1 rounded border px-2 py-1 text-sm tabular-nums";
+
   const badges = s.formats.map((f) => (
-    <small key={f}> {FORMAT_LABELS[f]}</small>
+    <span key={f} className="rounded bg-slate-200 px-1 text-xs text-slate-700">
+      {FORMAT_LABELS[f]}
+    </span>
   ));
 
   if (s.booking_url == null) {
     return (
-      <span>
+      <span className={`${base} border-dashed border-slate-300 text-slate-400`}>
         {time}
         {badges}
       </span>
@@ -26,6 +32,7 @@ export function TimeChip({ showtime: s }: { showtime: Showtime }) {
 
   return (
     <a
+      className={`${base} border-slate-300 bg-white hover:border-slate-800 hover:bg-slate-800 hover:text-white`}
       href={s.booking_url}
       target="_blank"
       rel="noopener noreferrer"
