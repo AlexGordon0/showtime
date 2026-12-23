@@ -1,0 +1,3967 @@
+{
+  "data": {
+    "allTheater": {
+      "nodes": [
+        {
+          "__typename": "Theater",
+          "id": "X11DP",
+          "path": "/theaters/x11dp-everyman-altrincham",
+          "name": "Altrincham",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&pcampaignid=web_share",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.3864,
+              "longitude": -2.3511
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/75/09/7509e0494e4445a052cec3db5b47864e.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "There are two entrances on either side of the venue with the main entrance on Central Way; both entrances have wheelchair/lift access. Once inside, all the screens are on the same level as the bar."
+            },
+            "location": {
+              "zip": "WA14 1RF",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Altrincham",
+              "address": "74-78 George Street"
+            },
+            "links": {
+              "facebook": "https://www.instagram.com/everymancinema/",
+              "instagram": "https://www.facebook.com/EverymanCinemas/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": "https://www.tiktok.com/@everymancinema",
+              "whatsapp": null
+            },
+            "pricing": [
+              {
+                "id": "UHJpY2luZzoxMDAwMDA5NjQ5",
+                "comment": "Description",
+                "currency": "GBP",
+                "name": "Standard price",
+                "price": 12.5
+              },
+              {
+                "id": "UHJpY2luZzoxMDAwMDA5NjUw",
+                "comment": "Details of ticket type",
+                "currency": "GBP",
+                "name": "Concession",
+                "price": 10
+              }
+            ],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0712",
+          "path": "/theaters/x0712-everyman-baker-street",
+          "name": "Baker Street",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5205,
+              "longitude": -0.1567
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/95/e7/95e7bb29ea8886b11b5f029588a9f2ff.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/9e/33/9e33383d764589fad4984c081b4968cd.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/57/8f/578ffc95e3d9dd2de64d253fa5be5194.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/23/b9/23b97e13739cf3a09c74461f7f6dde54.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "26 Steps down from entrance to the bar area and screens. No lift access."
+            },
+            "location": {
+              "zip": "W1U 6TJ",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "96-98 Baker Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X06SI",
+          "path": "/theaters/x06si-everyman-barnet",
+          "name": "Barnet",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.6465,
+              "longitude": -0.1877
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/32/b4/32b414b4f183156201cadfe9ffc227f9.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "No lift available, screens 1 and 5 are up a large number of steps.  Screens 2, 3 and 4 are all on the ground floor."
+            },
+            "location": {
+              "zip": "EN5 1AB",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "Barnet",
+              "address": "Great North Road"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01VT",
+          "path": "/theaters/g01vt-everyman-bath",
+          "name": "Bath",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.3783,
+              "longitude": -2.3584
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/a0/2c/a02c2dbd2ae8e044d8b1ebf200fa278b.jpeg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "BA1 1SS",
+              "state": "West England",
+              "stateAlt": "West England",
+              "country": null,
+              "city": "Bath",
+              "address": "6-8 Dorchester St"
+            },
+            "links": {
+              "facebook": null,
+              "instagram": null,
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": null,
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X077P",
+          "path": "/theaters/x077p-everyman-belsize-park",
+          "name": "Belsize Park",
+          "screens": [
+            {
+              "number": 1
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5508,
+              "longitude": -0.1657
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/44/1b/441bd0f0e1bfdb06f6de58824d0f8675.png"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/a6/a1/a6a1ea9aee831de0aeadd5183922c9c0.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/03/d8/03d8589649cccc9d55f37d5ef20a6c66.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "NW3 4QG",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "203 Haverstock Hill"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0VHE",
+          "path": "/theaters/x0vhe-everyman-birmingham-mailbox",
+          "name": "Birmingham Mailbox",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "01233 555642",
+            "email": null,
+            "coordinates": {
+              "latitude": 52.4761254,
+              "longitude": -1.9051574
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/e1/0a/e10afe63ed83a70c5403cd01b6822849.jpeg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/1c/4c/1c4c38491aa852b55ab134ee590622af.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/44/b6/44b694daec85b5f85d0b84b24ce6c1ae.jpeg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/10/51/10511e5524ac5d4d00dd97978c99125c.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "\"The Mailbox car park has 16 accessible spaces, located on Levels 1 and 2 of the car park. All accessible spaces are located close to pay machines and lifts.\n \n The cinema is fully accessible; screens 1 and 2 are on the ground floor. Screen 3 is downstairs, but there is a lift available.\""
+            },
+            "location": {
+              "zip": "B1 1RF",
+              "state": "West Midlands",
+              "stateAlt": "West Midlands",
+              "country": null,
+              "city": "Birmingham",
+              "address": "116 Wharfside Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G011I",
+          "path": "/theaters/g011i-everyman-borough-yards",
+          "name": "Borough Yards",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5061,
+              "longitude": -0.0868
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/59/75/597526bb5f44cc586684fc2342693e13.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/43/96/43960cf7fc7eae988b99f63b1c2029f3.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/71/37/7137648087d137f3b4794fb98e077e21.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/d0/a9/d0a961a94724ee5cb8f46d781a35b3c5.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/57/f9/57f956ea0301b04d8b61b4769903d58d.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "SE1 9PA",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "3 Dirty Lane"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G049A",
+          "path": "/theaters/g049a-everyman-brentford",
+          "name": "Brentford",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.4829,
+              "longitude": -0.3076
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/59/a8/59a8221cde7240f22fd285882dc76193.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/a4/52/a45273f686ddcaf2fe5d860258956534.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/73/b7/73b77a7a3469413be56f47866c63e544.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/79/af/79af04898a7194edf53634f85063aa21.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/f1/5b/f15bdf15c0fddc1e84d3cf91d096f479.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "TW8 8GJ",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "Brentford",
+              "address": "5 West Bradbury Yard"
+            },
+            "links": {
+              "facebook": null,
+              "instagram": null,
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": null,
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0X3Q",
+          "path": "/theaters/x0x3q-everyman-bristol",
+          "name": "Bristol",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.4631,
+              "longitude": -2.6095
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/35/54/355443f9145d9db4d25fb4606b998acc.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "Accessible entrance to the cinema is round to the left of the main entrance. Once inside screen 1 is accessed by either stairs or a lift. Screens 2 and 3 can be accessed by a ramp."
+            },
+            "location": {
+              "zip": "BS8 2NH",
+              "state": "West England",
+              "stateAlt": "West England",
+              "country": null,
+              "city": "Bristol",
+              "address": "Whiteladies Road"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11NT",
+          "path": "/theaters/x11nt-everyman-broadgate",
+          "name": "Broadgate",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5198,
+              "longitude": -0.0853
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/40/70/40702f68b90add9352a4e571543b01bc.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/c3/fa/c3fa716a0b1cead3c906d8bbd8b83de6.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/de/26/de26b0c7d1c551e4a6aec97ead76c4b3.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/a4/c5/a4c558a0d179be6c671c75de9a598005.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/c2/36/c236c2ddb17bdedf23c7925074fafd09.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "EC2M 2PF",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "1 Finsbury Avenue"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G0210",
+          "path": "/theaters/g0210-everyman-bury-st-edmunds",
+          "name": "Bury St Edmunds",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 52.2458,
+              "longitude": 0.7099
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/55/f5/55f50c6d38fe78fe1b7117eb135a2b6a.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/e7/e3/e7e35921e65fbcb67a55084b705c1ab3.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/cc/28/cc284a3ffeb1a6d998f53f09ce77203d.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/6c/29/6c29c7cab4eecb23ca8caa28dbc8d30a.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/be/13/be134e62fb66a6d7c12b0defaf06023f.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "IP33 3DG",
+              "state": "East England",
+              "stateAlt": "East England",
+              "country": null,
+              "city": "Bury St Edmunds",
+              "address": "The Arc Shopping Centre"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G02AM",
+          "path": "/theaters/g02am-everyman-cambridge",
+          "name": "Cambridge",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 52.204,
+              "longitude": 0.1218
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/fa/cd/facdb47f6822848cb99f5daafff33fb8.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/75/63/75630603621dedcf4f5e6775c2feb459.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/87/02/8702cc37f2fddc19c42cfb6de1a6855d.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/a0/03/a0036effe4a27a7794651c6e8d1e3f0e.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "CB2 3BJ",
+              "state": "East England",
+              "stateAlt": "East England",
+              "country": null,
+              "city": "Cambridge",
+              "address": "Unit 42, Grand Arcade"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://x.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": "https://www.youtube.com/@officialeverymancinemas",
+              "letterboxd": null,
+              "tiktok": "https://www.tiktok.com/@everymancinema",
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0VPB",
+          "path": "/theaters/x0vpb-everyman-canary-wharf",
+          "name": "Canary Wharf",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.506225413,
+              "longitude": -0.017764842
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/77/0c/770c841d75fedc5aa8f50e2188af9ed6.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "All screens are on the same level from the bar, no steps to get into them. The cinema is located on level minus 2 in Canary Wharf Crossrail Place. There are escalators and a lift down to the Everyman entrance."
+            },
+            "location": {
+              "zip": "E14 5AR",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "Crossrail Place - Level Minus Two"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11NU",
+          "path": "/theaters/x11nu-everyman-cardiff",
+          "name": "Cardiff",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.4636,
+              "longitude": -3.1661
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/f4/8a/f48acafa4496c5f79f395cd08cca0d4b.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "CF10 5BZ",
+              "state": "Wales",
+              "stateAlt": "Wales",
+              "country": null,
+              "city": "Cardiff",
+              "address": "Mermaid Quay"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500986"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0XMY",
+          "path": "/theaters/x0xmy-everyman-chelmsford",
+          "name": "Chelmsford",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            },
+            {
+              "number": 6
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.7342,
+              "longitude": 0.4755
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/59/85/598503b18859aa9e89143c3ae53cfa0b.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/8c/6b/8c6bd63612ab155905af89a956e626ee.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/bd/a7/bda71da08a286a409637fe29da3cf79b.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/b2/fd/b2fd045ec441e180e5993812fb2260f0.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/0d/0d/0d0ded392b7736392227ce3561c398e4.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "The cinema is accessed via a lift or stairs from the lobby up to the main bar (Level 2) from the ground floor lobby. All screens are on the same level as the bar."
+            },
+            "location": {
+              "zip": "CM1 1GD",
+              "state": "East England",
+              "stateAlt": "East England",
+              "country": null,
+              "city": "Chelmsford",
+              "address": "131 Bond Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X078X",
+          "path": "/theaters/x078x-everyman-chelsea",
+          "name": "Chelsea",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.4857,
+              "longitude": -0.1731
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/bc/cb/bccb4232bd0f76dbac7969f79c060b27.jpeg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "SW3 5EW",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "279 Kings Road"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01VU",
+          "path": "/theaters/g01vu-everyman-cheltenham",
+          "name": "Cheltenham",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.8998,
+              "longitude": -2.0739
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/d2/c4/d2c441655cf4026a8b895dad6c947f0f.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "GL50 1EU",
+              "state": "West England",
+              "stateAlt": "West England",
+              "country": null,
+              "city": "Cheltenham",
+              "address": "Regent Arcade Regent Street"
+            },
+            "links": {
+              "facebook": null,
+              "instagram": null,
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": null,
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11NR",
+          "path": "/theaters/x11nr-everyman-clitheroe",
+          "name": "Clitheroe",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.868,
+              "longitude": -2.3945
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/50/f9/50f95bbedc486392ffa140640ef08272.jpeg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "BB7 1EB",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Clitheroe",
+              "address": "Greenacre Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema?lang=en-gb",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11DR",
+          "path": "/theaters/x11dr-everyman-crystal-palace",
+          "name": "Crystal Palace",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.4192,
+              "longitude": -0.0793
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/ce/44/ce44366e62379c581aa20a90d0157939.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/60/7f/607f86b8d820135894891421f36a72d2.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/54/54/545431d37c2790bb2c2abbc707e3a8f4.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/14/e8/14e8e50bc4858139fc03f6606ea52f3c.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "Screens 1 - 3 are on the ground floor, while screen 4 is on the first floor accessed by stairs or a lift."
+            },
+            "location": {
+              "zip": "SE19 2TE",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "25 Church Road"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G018L",
+          "path": "/theaters/g018l-everyman-edinburgh",
+          "name": "Edinburgh",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 55.955,
+              "longitude": -3.189
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/fd/c6/fdc664ef5412b4e815493875efdc781a.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "EH1 3AD",
+              "state": "Scotland",
+              "stateAlt": "Scotland",
+              "country": null,
+              "city": "Edinburgh",
+              "address": "St James Quarter"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [
+              {
+                "id": "UHJpY2luZzoxMDAwMDA5NjUx",
+                "comment": "Price description here",
+                "currency": "GBP",
+                "name": "Standard",
+                "price": 12.5
+              },
+              {
+                "id": "UHJpY2luZzoxMDAwMDA5NjUy",
+                "comment": "Description of ticket type",
+                "currency": "GBP",
+                "name": "Concession",
+                "price": 11
+              }
+            ],
+            "logo": null
+          },
+          "localization": {
+            "id": "500984"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01HI",
+          "path": "/theaters/g01hi-everyman-egham",
+          "name": "Egham",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.43104,
+              "longitude": -0.54807
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/a3/16/a316e8d4caf82948d379286f5137a9b9.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/ab/99/ab993521e7041f04f7d5dd0e20aa7150.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/be/22/be22edbbae512dbe2ac9b74c68cb570c.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/18/a4/18a44d700e00ba3b5e8dd54026fd4867.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/18/5f/185f3394e0d2a642ec9387b5347a52ae.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "Part of the stunning new development in Magna Square, Everyman Egham features four unique cinema screens, a Spielburger restaurant, and a large bar with a chic mezzanine lounge."
+            },
+            "location": {
+              "zip": "TW20 9FG",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Egham",
+              "address": "Gem House"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X06UF",
+          "path": "/theaters/x06uf-everyman-esher",
+          "name": "Esher",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.370755,
+              "longitude": -0.3639446
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/3b/5c/3b5c976fa4c41a851359a8530026a6db.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "Screen 1 is split over 2 floors, with rows A-C accessed via the ground floor and rows D-J on the first floor.  Screens 3 and 4 are on the ground floor, while screen 2 is up a flight of stairs. No lift available."
+            },
+            "location": {
+              "zip": "KT10 9RT",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Esher",
+              "address": "22 High Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X06SK",
+          "path": "/theaters/x06sk-everyman-gerrards-cross",
+          "name": "Gerrards Cross",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.589,
+              "longitude": -0.553
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/dc/2a/dc2aaad33d8ab3b3501ebc4e8591d81a.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "There is a ramp up to the main entrance.  Doors are manually operated. Only screen 1 is wheelchair accessible; there is no lift in the building.  There are approximately 20 steps up to screen 2."
+            },
+            "location": {
+              "zip": "SL9 8PN",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Gerrards Cross",
+              "address": "Ethorpe Crescent"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11DQ",
+          "path": "/theaters/x11dq-everyman-glasgow",
+          "name": "Glasgow",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": "https://apple.co/2XQOYmB",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 55.8593,
+              "longitude": -4.2545
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/13/3b/133b70153537c8b1aecaaaf35809f27f.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/58/f3/58f344120bf9f97e06e3edf70d8a1b4a.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/4e/24/4e24cf0dbd1991610bc1189f3128b1cc.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/8a/ee/8aeefcc08175d1634af696a271d5fc9f.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "\"No stairs or lift to access the venue, bar area and screens are all on ground level.\n The cinema is located within a shopping centre which has lifts and escalators.\""
+            },
+            "location": {
+              "zip": "G1 3JN",
+              "state": "Scotland",
+              "stateAlt": "Scotland",
+              "country": null,
+              "city": "Glasgow",
+              "address": "Princes Square - Unit 3-5"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": "https://apple.co/2yFN7D8",
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [
+              {
+                "id": "UHJpY2luZzoxMDAwMDA1NTgy",
+                "comment": null,
+                "currency": "EUR",
+                "name": "Standard",
+                "price": 10
+              }
+            ],
+            "logo": null
+          },
+          "localization": {
+            "id": "500984"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X06ZW",
+          "path": "/theaters/x06zw-everyman-hampstead",
+          "name": "Hampstead",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 2
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&gl=GB",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5563,
+              "longitude": -0.1788
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/55/c2/55c256f859faa090c6dd2081b1ac86d6.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/ad/1b/ad1b114ec21738c9f4940ed6c52fd760.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/0c/07/0c075c0052c4cc54dd6010e2c04e841f.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "There is no lift, only screen 1 is wheelchair accessible directly from street level via the fire exit. The main entrance and bar are not accessible. (not main entrance, bar is not accessible)."
+            },
+            "location": {
+              "zip": "NW3 6TX",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "5 Holly Bush Vale"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0X9K",
+          "path": "/theaters/x0x9k-everyman-harrogate",
+          "name": "Harrogate",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.9915,
+              "longitude": -1.5377
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/c4/39/c4397320093dd04a4dada2f2787caf3a.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "The cinema is fully accessible, with lift access from the lobby to the bar, and from the bar up to screens."
+            },
+            "location": {
+              "zip": "HG1 1HQ",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Harrogate",
+              "address": "Westgate House"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11LP",
+          "path": "/theaters/x11lp-everyman-horsham",
+          "name": "Horsham",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.0622,
+              "longitude": -0.3269
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/7f/9f/7f9fd0ba80f1539e876e05781b35c4ab.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "There is a lift from the entrance lobby up to the Bar. There is then step-free access from the bar to all screens via an adjacent lift."
+            },
+            "location": {
+              "zip": "RH12 1EH",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Horsham",
+              "address": "16 Piries Place"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0X5P",
+          "path": "/theaters/x0x5p-everyman-kings-cross",
+          "name": "King's Cross",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5373,
+              "longitude": -0.1242
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/af/a2/afa27b88590a32db76b159207d0dce78.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "\"All screens are wheelchair accessible. Screen 1 is on the ground floor of the main building, while the bar and screens 2 and 3 are on the first floor. All floors are accessible via a lift. There is a disabled toilet on the same level as the bar. \n \nScreen 4 is located at the former Everyman on the Corner site, a few minutes away from the main building and is also wheelchair accessible.\""
+            },
+            "location": {
+              "zip": "N1C 4DN",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "14-18 Handyside Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0QM5",
+          "path": "/theaters/x0qm5-everyman-leeds",
+          "name": "Leeds",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.7971,
+              "longitude": -1.5452
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/28/94/289489cd8d578877ab0a74a2089e1b76.jpeg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/ca/0b/ca0bfedf74b783a1f3749d97866c975b.JPG"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/d5/d5/d5d5a7394714a1809518bc198c336e36.JPG"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/54/2c/542c41b3494cdd41a214533bc494d1c1.JPG"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/2c/0b/2c0b1e90e4e54048453888b55f43588c.JPG"
+              }
+            ],
+            "localeData": {
+              "description": "Stairs/lift required to access the cinema, but the lift serves all floors so all screens are wheelchair accessible."
+            },
+            "location": {
+              "zip": "LS1 5AY",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Leeds",
+              "address": "Level 4 - Trinity Leeds - Albion Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G004G",
+          "path": "/theaters/g004g-everyman-lincoln",
+          "name": "Lincoln",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.227212,
+              "longitude": -0.538933
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/28/e5/28e5c54d1e326c9582d568d5c02cf8a0.jpeg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "LN5 7ET",
+              "state": "East Midlands",
+              "stateAlt": "East Midlands",
+              "country": null,
+              "city": "Lincoln",
+              "address": "Exchange Square"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11I7",
+          "path": "/theaters/x11i7-everyman-liverpool",
+          "name": "Liverpool",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.4068,
+              "longitude": -2.9851
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/76/b7/76b723d049fe560d6748c86a8dfb55f3.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "The cinema is located within the Metquarter shopping centre and is accessed via a lift or escalator. Once inside the cinema, screens 1 -3 are on the same level as the bar and screen 4 is accessed via a lift."
+            },
+            "location": {
+              "zip": "L1 6DA",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Liverpool",
+              "address": "35 Whitechapel"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0LWI",
+          "path": "/theaters/x0lwi-everyman-maida-vale",
+          "name": "Maida Vale",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5281,
+              "longitude": -0.1818
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/52/58/52584625baaf9b856a684ca10880a53f.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/c1/2a/c12ae0adc51ca87c99877b8a93ad9ab1.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/ac/ed/acedd04ffcceaa378ed475e95d67f68b.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/bd/a2/bda24e997db5edfca904ff3855b5fc59.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "W9 1RU",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "215 Sutherland Avenue"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11NP",
+          "path": "/theaters/x11np-everyman-manchester-st-johns",
+          "name": "Manchester St. John's",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.4788,
+              "longitude": -2.2528
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/5b/01/5b01c3efe5c76011fec8a70eeb4a596d.jpeg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "M3 4AS",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Manchester",
+              "address": "ABC Building"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01RL",
+          "path": "/theaters/g01rl-everyman-marlow",
+          "name": "Marlow",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5722,
+              "longitude": -0.7773
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/0a/d0/0ad03ca474fc061c9de77b0e2f4b10ab.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/87/57/8757d92a03a3ef6628c6562497cfcfab.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/c3/d8/c3d89c69884e590d8f0ede7311b648f7.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/88/84/88847d9bf7a21396237cb8d2ae787058.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/b4/10/b4103b89f2944de1569c8bf0d957274b.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/20/e7/20e7343c5bb74e46e581eb18bf0003cc.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "SL7  1BE",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Marlow",
+              "address": "1 Market Square"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/Everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X06SN",
+          "path": "/theaters/x06sn-everyman-muswell-hill",
+          "name": "Muswell Hill",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5897,
+              "longitude": -0.1458
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/43/34/4334f739a1364e229efc14d2db94b7af.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "No lift in this cinema. There is wheelchair access to screens 1, 2 and 3 only.  Screens 4 and 5 are up multiple flights of stairs."
+            },
+            "location": {
+              "zip": "N10 3HP",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "Fortis Green Road"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11KB",
+          "path": "/theaters/x11kb-everyman-newcastle",
+          "name": "Newcastle",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 54.9726,
+              "longitude": -1.6125
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/1f/40/1f4013e790f9daf3e34332d0de06263c.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "This cinema is located below ground level. The bar and all screens are accessible via lifts."
+            },
+            "location": {
+              "zip": "NE1 6EF",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Newcastle Upon Tyne",
+              "address": "75-85 Grey Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01OJ",
+          "path": "/theaters/g01oj-everyman-northallerton",
+          "name": "Northallerton",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 54.3383702,
+              "longitude": -1.4310334
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/c8/4b/c84bd36d7c0485a4bb2bf24983a9f7db.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/29/25/292569cfa8cee08136087f0a9b50566f.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/8f/32/8f32812bc2e5209d6a61adc868b60f75.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/a2/7e/a27e1191115d632bd240e34191107cb9.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/c0/76/c076f7eb6b77237ef2f1edb0a1d1cc74.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "DL6 1NW",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "Northallerton",
+              "address": "Treadmills, East Rd"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X070Y",
+          "path": "/theaters/x070y-everyman-oxted",
+          "name": "Oxted",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.2573,
+              "longitude": -0.0062
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/a3/5c/a35cdbffeae3cc90a40cef2279032d71.jpeg"
+              }
+            ],
+            "localeData": {
+              "description": "\"Cinema is on street level (no steps for access).\n The entrance to Screen 1 is up a flight of stairs, there is no lift available.\n Screens 2 and 3 a are both on the ground level – each screen has a space for a wheelchair and a companion seat on the back row.\""
+            },
+            "location": {
+              "zip": "RH8 9EE",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Oxted",
+              "address": "7 Station Road West"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01RJ",
+          "path": "/theaters/g01rj-everyman-plymouth",
+          "name": "Plymouth",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 50.3616,
+              "longitude": -4.1648
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/ae/bf/aebf697e8245dbeaebebea245a5c8c5b.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/74/36/7436c9319c90084e246c74340e2a2382.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/75/c0/75c00f45169a500d30b08915e0277339.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/f5/4b/f54bdc6dfd7a2c9afe61a603c16ff790.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "PL1 3RP",
+              "state": "South West England",
+              "stateAlt": "South West England",
+              "country": null,
+              "city": "Plymouth",
+              "address": "Melville Building Royal William Yard"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/Everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X070X",
+          "path": "/theaters/x070x-everyman-reigate",
+          "name": "Reigate",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.2368,
+              "longitude": -0.2042
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/ee/ec/eeec8a3917442d7cb3b758332189106e.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "Only screen 1 is wheelchair accessible. Screen 2 is accessed by stairs and there is no lift available."
+            },
+            "location": {
+              "zip": "RH2 7RP",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Reigate",
+              "address": "Bancroft Road"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G01QM",
+          "path": "/theaters/g01qm-everyman-salisbury",
+          "name": "Salisbury",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.0706,
+              "longitude": -1.7949
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/77/45/7745b54a6a9db6a57eb689ebe3c66a56.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/98/26/982601aa4cab751ca3fb94332ce53046.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/5d/38/5d38b95b654b6b75d33dd213df68961f.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/ee/14/ee142b54f966fff39693c54ccf9ca291.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/1f/00/1f0026ee572872981cbfb6209de32204.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "SP1 1DP",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Salisbury",
+              "address": "17 Endless Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X077O",
+          "path": "/theaters/x077o-everyman-screen-on-the-green",
+          "name": "Screen on the Green",
+          "screens": [
+            {
+              "number": 1
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5368,
+              "longitude": -0.1035
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/68/93/68930df31326d907095f7de48f0fc6ae.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "N1 0NP",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "83 Upper Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G029X",
+          "path": "/theaters/g029x-everyman-stratford-international",
+          "name": "Stratford International",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5426915,
+              "longitude": -0.0099998
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/c8/fb/c8fbb4a41d5f8c95bb0f3214444e38e0.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "E20 1JQ",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "4 Redman Place"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": "https://www.youtube.com/@officialeverymancinemas",
+              "letterboxd": null,
+              "tiktok": "https://www.tiktok.com/@everymancinema",
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0YZU",
+          "path": "/theaters/x0yzu-everyman-stratford-upon-avon",
+          "name": "Stratford-upon-Avon",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 52.1927,
+              "longitude": -1.7079
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/af/83/af8340ac97cb7050ab277808b58b073d.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/b5/77/b5771ef93db5f4ce9f9d620aa389276a.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/48/df/48dfcf2a750a046f35130cc20e75d727.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/87/ab/87abd7de0506e2b3f6fa584a488b254a.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/8e/f2/8ef25067ab9c5b47b3917e7d98a60f4f.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "There is a lift up to the bar area and screens from the entrance."
+            },
+            "location": {
+              "zip": "CV37 6LP",
+              "state": "West Midlands",
+              "stateAlt": "West Midlands",
+              "country": null,
+              "city": "Stratford-upon-Avon",
+              "address": "Bell Court - Wood Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "G05D7",
+          "path": "/theaters/g05d7-everyman-at-the-whiteley",
+          "name": "The Whiteley",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": 5
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": "https://play.google.com/store/apps/details?id=com.everymancinema.customer&hl=en_GB&pli=1",
+            "iosUrl": "https://apps.apple.com/gb/app/everyman/id1449968931",
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.5138551,
+              "longitude": -0.1883311
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/ab/e5/abe5a6fda4becbb2269b1e3b7d7420c3.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/21/a1/21a18dab9a8087175a7dab813ba81e0f.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/6b/6e/6b6eb95b08c5d46fa1bcd3f2198f07a5.jpg"
+              },
+              {
+                "url": "https://all.web.img.acsta.net/img/7c/8e/7c8ee2341449e3cc91cf2fefd7a6d9e5.jpg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "W2 4DB",
+              "state": "Greater London",
+              "stateAlt": "Greater London",
+              "country": null,
+              "city": "London",
+              "address": "8 Porchester Gardens"
+            },
+            "links": {
+              "facebook": null,
+              "instagram": null,
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": null,
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0710",
+          "path": "/theaters/x0710-everyman-walton",
+          "name": "Walton",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.3839,
+              "longitude": -0.4168
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/a3/00/a300a49804b2c77a486f9df1c834d2dc.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "Screen 1 is at ground level and wheelchair accessible. No steps within the screen, each row is accessed via a ramp. Screen 2 is upstairs and there is no lift available. The rows are stepping in screen 2."
+            },
+            "location": {
+              "zip": "KT12 1DN",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Walton-on-Thames",
+              "address": "85-89 High Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X0711",
+          "path": "/theaters/x0711-everyman-winchester",
+          "name": "Winchester",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.0605,
+              "longitude": -1.3187
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/20/90/20904553f62e27ff33e74ad088b6a011.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "The cinema is fully accessible."
+            },
+            "location": {
+              "zip": "SO23 9EG",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Winchester",
+              "address": "Southgate Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X11NV",
+          "path": "/theaters/x11nv-everyman-wokingham",
+          "name": "Wokingham",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 51.4093,
+              "longitude": -0.8381
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/87/44/87442d5ef6f7a2bb124c62ec75902270.jpeg"
+              }
+            ],
+            "localeData": null,
+            "location": {
+              "zip": "RG40 2FE",
+              "state": "South England",
+              "stateAlt": "South England",
+              "country": null,
+              "city": "Wokingham",
+              "address": "Elms Walk"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        },
+        {
+          "__typename": "Theater",
+          "id": "X06TJ",
+          "path": "/theaters/x06tj-everyman-york",
+          "name": "York",
+          "screens": [
+            {
+              "number": 1
+            },
+            {
+              "number": 2
+            },
+            {
+              "number": 3
+            },
+            {
+              "number": 4
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            },
+            {
+              "number": null
+            }
+          ],
+          "showtimeWeekReleaseDay": 5,
+          "timeZone": "Europe/London",
+          "ticketingProvider": "default",
+          "theaterGroups": [],
+          "country": {
+            "name": "United Kingdom",
+            "iso31661A2": "GB"
+          },
+          "practicalInfo": {
+            "androidUrl": null,
+            "iosUrl": null,
+            "closed": false,
+            "nextOpening": null,
+            "temporaryClosure": null,
+            "phone": "",
+            "email": null,
+            "coordinates": {
+              "latitude": 53.9547,
+              "longitude": -1.0929
+            },
+            "images": [
+              {
+                "url": "https://all.web.img.acsta.net/img/b7/6a/b76a4ee7bb01604cd0b7ba80688796bf.jpg"
+              }
+            ],
+            "localeData": {
+              "description": "There is a ramp at the entrance to the bar area. \nScreens 2 and 3 are accessible and are on the same level as the bar.  \nScreens 1 and 4 are only accessible my stairs."
+            },
+            "location": {
+              "zip": "YO24 1AJ",
+              "state": "North England",
+              "stateAlt": "North England",
+              "country": null,
+              "city": "York",
+              "address": "Blossom Street"
+            },
+            "links": {
+              "facebook": "https://www.facebook.com/EverymanCinemas/",
+              "instagram": "https://www.instagram.com/everymancinema/",
+              "linkedin": null,
+              "pinterest": null,
+              "snapchat": null,
+              "twitter": "https://twitter.com/everymancinema",
+              "vk": null,
+              "wechat": null,
+              "youtube": null,
+              "letterboxd": null,
+              "tiktok": null,
+              "whatsapp": null
+            },
+            "pricing": [],
+            "logo": null
+          },
+          "localization": {
+            "id": "500988"
+          }
+        }
+      ]
+    }
+  }
+}
