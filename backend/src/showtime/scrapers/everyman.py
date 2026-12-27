@@ -1,22 +1,19 @@
 import json
-import time
 from datetime import datetime, timedelta
 from json import JSONDecodeError
-from typing import Any, Self
+from typing import Any
 
 import httpx
 
 from showtime.scrapers.base import (
-    USER_AGENT,
     Format,
     RawCinema,
     RawFilm,
     RawShowtime,
     ScraperError,
 )
+from showtime.scrapers.http import SHAPE_ERRORS, HttpScraper
 from showtime.timeutil import LONDON
-
-MIN_REQUEST_INTERVAL = 1.0  # seconds
 
 BASE_URL = "https://www.everymancinema.com"
 CINEMAS_PATH = "/page-data/sq/d/2379724323.json"
@@ -32,45 +29,33 @@ _TAG_FORMATS: dict[str, Format] = {
 }
 
 
-class EverymanClient:
+class EverymanClient(HttpScraper):
     name = "Everyman"
     slug = "everyman"
     website = BASE_URL
 
     def __init__(self, transport: httpx.BaseTransport | None = None) -> None:
-        self._http = httpx.Client(
-            base_url=BASE_URL,
-            headers={
-                "User-Agent": USER_AGENT,
-                "Accept": "application/json",
-            },
-            timeout=20,
-            follow_redirects=True,
-            transport=transport,
-        )
-        self._last_request_at: float | None = None
+        super().__init__(transport)
         self._films: dict[str, RawFilm] = {}
-
-    def __enter__(self) -> Self:
-        return self
-
-    def __exit__(self, *exc: object) -> None:
-        self._http.close()
 
     def fetch_cinemas(self) -> list[RawCinema]:
         try:
             return parse_cinemas(self._get(CINEMAS_PATH))
-        except (ValueError, TypeError, LookupError, AttributeError) as e:
+        except SHAPE_ERRORS as e:
             raise ScraperError("Everyman: unexpected response shape") from e
 
     def fetch_showtimes(self, cinema_external_id: str) -> list[RawShowtime]:
         try:
             today = datetime.now(LONDON).date()
-            theatre = {"id": cinema_external_id, "timeZone": "Europe/London"}
+            # spaces in the JSON cause a 500
+            theatre = json.dumps(
+                {"id": cinema_external_id, "timeZone": "Europe/London"},
+                separators=(",", ":"),
+            )
             schedule: dict[str, Any] = self._get(
                 SCHEDULE_PATH,
                 params={
-                    "theaters": json.dumps(theatre, separators=(",", ":")),
+                    "theaters": theatre,
                     "from": f"{today}T00:00:00",
                     "to": f"{today + timedelta(days=365)}T00:00:00",
                 },
@@ -92,7 +77,7 @@ class EverymanClient:
                 self._films.update(films)
 
             return parse_showtimes(schedule, self._films)
-        except (ValueError, TypeError, LookupError, AttributeError) as e:
+        except SHAPE_ERRORS as e:
             raise ScraperError("Everyman: unexpected response shape") from e
 
     def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
@@ -102,26 +87,6 @@ class EverymanClient:
             return response.json()
         except JSONDecodeError as e:
             raise ScraperError(f"Everyman: expected JSON from {path}.") from e
-
-    def _request(self, path: str, **kwargs: Any) -> httpx.Response:
-        try:
-            self._throttle()
-            return self._http.get(path, **kwargs)
-        except httpx.HTTPError as e:
-            raise ScraperError(f"Everyman: request to {path} failed: {e}") from e
-
-    def _throttle(self) -> None:
-        if self._last_request_at is not None:
-            time_elapsed = time.monotonic() - self._last_request_at
-            if time_elapsed < MIN_REQUEST_INTERVAL:
-                time.sleep(MIN_REQUEST_INTERVAL - time_elapsed)
-        self._last_request_at = time.monotonic()
-
-    def _check_status(self, response: httpx.Response, path: str) -> None:
-        try:
-            response.raise_for_status()
-        except httpx.HTTPStatusError as e:
-            raise ScraperError(f"Everyman: request to {path} failed: {e}") from e
 
 
 def parse_cinemas(data: dict[str, Any]) -> list[RawCinema]:

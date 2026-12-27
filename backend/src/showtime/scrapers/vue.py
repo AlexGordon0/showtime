@@ -1,61 +1,42 @@
-import time
 from datetime import datetime
 from json import JSONDecodeError
-from typing import Any, Self
+from typing import Any
 
 import httpx
 
 from showtime.scrapers.base import (
-    USER_AGENT,
     RawCinema,
     RawFilm,
     RawShowtime,
     ScraperError,
 )
+from showtime.scrapers.http import SHAPE_ERRORS, HttpScraper
 from showtime.timeutil import LONDON
-
-MIN_REQUEST_INTERVAL = 1.0  # seconds
 
 BASE_URL = "https://www.myvue.com"
 CINEMAS_PATH = "/api/microservice/showings/cinemas"
 
 
-class VueClient:
+class VueClient(HttpScraper):
     name = "Vue"
     slug = "vue"
     website = BASE_URL
 
     def __init__(self, transport: httpx.BaseTransport | None = None) -> None:
-        self._http = httpx.Client(
-            base_url=BASE_URL,
-            headers={
-                "User-Agent": USER_AGENT,
-                "Accept": "application/json",
-            },
-            timeout=20,
-            follow_redirects=True,
-            transport=transport,
-        )
+        super().__init__(transport)
         self._token: str | None = None
-        self._last_request_at: float | None = None
-
-    def __enter__(self) -> Self:
-        return self
-
-    def __exit__(self, *exc: object) -> None:
-        self._http.close()
 
     def fetch_cinemas(self) -> list[RawCinema]:
         try:
             return parse_cinemas(self._get(CINEMAS_PATH))
-        except (ValueError, TypeError, KeyError) as e:
+        except SHAPE_ERRORS as e:
             raise ScraperError("Vue: unexpected response shape") from e
 
     def fetch_showtimes(self, cinema_external_id: str) -> list[RawShowtime]:
         try:
             path = f"{CINEMAS_PATH}/{cinema_external_id}/films"
             return parse_showtimes(self._get(path, params={"includesSession": "true"}))
-        except (ValueError, TypeError, KeyError) as e:
+        except SHAPE_ERRORS as e:
             raise ScraperError("Vue: unexpected response shape") from e
 
     def _get(self, path: str, params: dict[str, str] | None = None) -> dict[str, Any]:
@@ -94,26 +75,6 @@ class VueClient:
     def _send(self, path: str, params: dict[str, str] | None = None) -> httpx.Response:
         headers = {"Authorization": f"Bearer {self._token}"}
         return self._request(path, headers=headers, params=params)
-
-    def _request(self, path: str, **kwargs: Any) -> httpx.Response:
-        try:
-            self._throttle()
-            return self._http.get(path, **kwargs)
-        except httpx.HTTPError as e:
-            raise ScraperError(f"Vue: request to {path} failed: {e}") from e
-
-    def _throttle(self) -> None:
-        if self._last_request_at is not None:
-            time_elapsed = time.monotonic() - self._last_request_at
-            if time_elapsed < MIN_REQUEST_INTERVAL:
-                time.sleep(MIN_REQUEST_INTERVAL - time_elapsed)
-        self._last_request_at = time.monotonic()
-
-    def _check_status(self, response: httpx.Response, path: str) -> None:
-        try:
-            response.raise_for_status()
-        except httpx.HTTPStatusError as e:
-            raise ScraperError(f"Vue: request to {path} failed: {e}") from e
 
 
 def parse_cinemas(data: dict[str, Any]) -> list[RawCinema]:

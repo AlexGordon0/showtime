@@ -4,7 +4,7 @@ from pathlib import Path
 import httpx
 import pytest
 
-from showtime.scrapers import vue
+from showtime.scrapers import http
 from showtime.scrapers.base import USER_AGENT, ScraperError
 from showtime.scrapers.vue import (
     CINEMAS_PATH,
@@ -23,7 +23,7 @@ SHOWTIMES = parse_showtimes(SHOWINGS_JSON)
 
 @pytest.fixture(autouse=True)
 def no_throttle(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setattr(vue, "MIN_REQUEST_INTERVAL", 0)
+    monkeypatch.setattr(http, "MIN_REQUEST_INTERVAL", 0)
 
 
 def homepage(token: str = "fresh") -> httpx.Response:

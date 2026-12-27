@@ -10,7 +10,7 @@ from typing import Any
 import httpx
 import pytest
 
-from showtime.scrapers import SCRAPERS, everyman
+from showtime.scrapers import SCRAPERS, http
 from showtime.scrapers.base import USER_AGENT, ScraperError
 from showtime.scrapers.everyman import (
     CINEMAS_PATH,
@@ -37,7 +37,7 @@ Handler = Callable[[httpx.Request], httpx.Response]
 
 @pytest.fixture(autouse=True)
 def no_throttle(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setattr(everyman, "MIN_REQUEST_INTERVAL", 0)
+    monkeypatch.setattr(http, "MIN_REQUEST_INTERVAL", 0)
 
 
 def make_client(handler: Handler) -> EverymanClient:
@@ -296,7 +296,7 @@ def test_requests_are_spaced_out(monkeypatch: pytest.MonkeyPatch) -> None:
             return httpx.Response(200, json=SCHEDULE_JSON)
         return movies_response(request)
 
-    monkeypatch.setattr(everyman, "MIN_REQUEST_INTERVAL", 1.0)
+    monkeypatch.setattr(http, "MIN_REQUEST_INTERVAL", 1.0)
     monkeypatch.setattr(time, "monotonic", lambda: now)
     monkeypatch.setattr(time, "sleep", sleep)
 
