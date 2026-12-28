@@ -29,6 +29,7 @@ class CinemaOut(OrmModel):
 class CinemaRef(OrmModel):
     id: int
     name: str
+    chain: ChainOut
 
 
 class FilmOut(OrmModel):

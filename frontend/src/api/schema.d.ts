@@ -109,6 +109,7 @@ export interface components {
             id: number;
             /** Name */
             name: string;
+            chain: components["schemas"]["ChainOut"];
         };
         /** FilmOut */
         FilmOut: {

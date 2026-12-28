@@ -372,7 +372,16 @@ def test_response_shape(client: TestClient, session: Session) -> None:
         "formats": ["3d"],
         "screen": "Screen 7",
         "booking_url": "https://example.com/book/1",
-        "cinema": {"id": cinema, "name": "API Cinema c1"},
+        "cinema": {
+            "id": cinema,
+            "name": "API Cinema c1",
+            "chain": {
+                "id": body["cinema"]["chain"]["id"],
+                "slug": "apitest-showtimes",
+                "name": "API Test Chain",
+                "website": "https://example.com",
+            },
+        },
         "film": {
             "id": film_id(session, "Full"),
             "title": PREFIX + "Full",

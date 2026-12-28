@@ -10,7 +10,16 @@ function film(id: number, title: string): FilmRef {
 }
 
 function cinema(id: number, name: string): CinemaRef {
-  return { id, name };
+  return {
+    id,
+    name,
+    chain: {
+      id: 1,
+      slug: "vue",
+      name: "Vue",
+      website: "https://www.myvue.com",
+    },
+  };
 }
 
 const filmA = film(1, "Arrival");

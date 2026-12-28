@@ -21,7 +21,12 @@ export function FilmCard({ group: { film, cinemas } }: Props) {
       <ul>
         {cinemas.map(({ cinema, showtimes }) => (
           <li key={cinema.id}>
-            <h3 className="mt-3 text-sm font-medium">{cinema.name}</h3>
+            <h3 className="mt-3 text-sm font-medium">
+              {cinema.name}{" "}
+              <span className="font-normal text-slate-500">
+                {cinema.chain.name}
+              </span>
+            </h3>
             <ul className="mt-1 flex flex-wrap gap-2">
               {showtimes.map((s) => (
                 <li key={s.id}>

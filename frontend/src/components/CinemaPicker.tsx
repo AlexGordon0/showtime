@@ -11,7 +11,7 @@ export function CinemaPicker({ cinemas, selected, onChange }: Props) {
   const searchId = useId();
   const [search, setSearch] = useState("");
   const visible = cinemas.filter((c) =>
-    c.name.toLowerCase().includes(search.toLowerCase()),
+    `${c.name} ${c.chain.name}`.toLowerCase().includes(search.toLowerCase()),
   );
 
   function toggle(id: number) {
@@ -60,7 +60,9 @@ export function CinemaPicker({ cinemas, selected, onChange }: Props) {
                 checked={selected.includes(c.id)}
                 onChange={() => toggle(c.id)}
               />
-              {c.name}
+              <span>
+                {c.name} <span className="text-slate-500">{c.chain.name}</span>
+              </span>
             </label>
           </li>
         ))}

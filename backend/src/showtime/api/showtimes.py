@@ -7,7 +7,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import joinedload
 
 from showtime.api.deps import SessionDep
-from showtime.models import Showtime
+from showtime.models import Cinema, Showtime
 from showtime.schemas import ShowtimeOut
 from showtime.timeutil import london_day_range
 
@@ -29,7 +29,10 @@ def list_showtimes(
 
     stmt = (
         select(Showtime)
-        .options(joinedload(Showtime.film), joinedload(Showtime.cinema))
+        .options(
+            joinedload(Showtime.film),
+            joinedload(Showtime.cinema).joinedload(Cinema.chain),
+        )
         .where(Showtime.starts_at >= start, Showtime.starts_at < end)
         .order_by(Showtime.starts_at, Showtime.id)
     )
