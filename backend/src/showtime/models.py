@@ -60,6 +60,9 @@ class Film(Base):
     poster_url: Mapped[str | None]
     tmdb_id: Mapped[int | None] = mapped_column(unique=True)
 
+    match_name: Mapped[str] = mapped_column(index=True)
+    edition: Mapped[str | None]
+
 
 class Showtime(Base):
     __tablename__ = "showtimes"
@@ -78,3 +81,15 @@ class Showtime(Base):
     )
     cinema: Mapped["Cinema"] = relationship(lazy="raise")
     film: Mapped["Film"] = relationship(lazy="raise")
+
+    event: Mapped[str | None]
+
+
+class FilmAlias(Base):
+    __tablename__ = "film_aliases"
+    __table_args__ = (UniqueConstraint("chain_id", "raw_title"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    film_id: Mapped[int] = mapped_column(ForeignKey("films.id", ondelete="CASCADE"))
+    chain_id: Mapped[int] = mapped_column(ForeignKey("chains.id"))
+    raw_title: Mapped[str]
