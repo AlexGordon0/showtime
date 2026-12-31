@@ -1,6 +1,6 @@
 import pytest
 
-from showtime.titles import ParsedTitle, normalise_title
+from showtime.titles import normalise_title
 
 
 @pytest.mark.parametrize(
@@ -48,7 +48,24 @@ from showtime.titles import ParsedTitle, normalise_title
 def test_title_is_split_into_parts(
     raw: str, name: str, edition: str | None, event: str | None
 ) -> None:
-    assert normalise_title(raw) == ParsedTitle(name=name, edition=edition, event=event)
+    parsed = normalise_title(raw)
+    assert (parsed.name, parsed.edition, parsed.event) == (name, edition, event)
+
+
+@pytest.mark.parametrize(
+    ("raw", "title"),
+    [
+        ("Members’ Preview: Artificial", "Artificial"),
+        ("Jumanji: Open World ", "Jumanji: Open World"),
+        # Only the event is removed: the season tells two broadcasts apart.
+        (
+            "RBO Cinema Season 2026-27: The Nutcracker",
+            "RBO Cinema Season 2026-27: The Nutcracker",
+        ),
+    ],
+)
+def test_display_title_is_the_original_without_its_event(raw: str, title: str) -> None:
+    assert normalise_title(raw).title == title
 
 
 @pytest.mark.parametrize(
@@ -116,4 +133,5 @@ def test_seasons_of_the_same_production_differ_only_by_edition() -> None:
     ],
 )
 def test_numbers_that_belong_to_the_title_are_kept(raw: str, name: str) -> None:
-    assert normalise_title(raw) == ParsedTitle(name=name, edition=None, event=None)
+    parsed = normalise_title(raw)
+    assert (parsed.name, parsed.edition, parsed.event) == (name, None, None)

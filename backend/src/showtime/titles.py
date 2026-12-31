@@ -18,6 +18,7 @@ _SERIES = {
 @dataclass(frozen=True, kw_only=True)
 class ParsedTitle:
     name: str
+    title: str
     edition: str | None
     event: str | None
 
@@ -31,22 +32,22 @@ def normalise_title(raw: str) -> ParsedTitle:
         event, _, title = title.partition(":")
         title = title.strip()
 
-    title = _ANNIVERSARY.sub("", title)
+    name = _ANNIVERSARY.sub("", title)
 
-    if match := _YEAR.search(title):
+    if match := _YEAR.search(name):
         edition = match[1]
-        title = _YEAR.sub("", title)
+        name = _YEAR.sub("", name)
 
-    if match := _SEASON.search(title):
+    if match := _SEASON.search(name):
         edition = f"{match[1]}-{match[2]}"
-        title = _SEASON.sub("", title)
+        name = _SEASON.sub("", name)
 
     for short, full in _SERIES.items():
-        if title.startswith(short):
-            title = full + title.removeprefix(short)
+        if name.startswith(short):
+            name = full + name.removeprefix(short)
 
-    title = _fold(title)
-    return ParsedTitle(name=title, edition=edition, event=event)
+    name = _fold(name)
+    return ParsedTitle(name=name, title=title, edition=edition, event=event)
 
 
 def _fold(text: str) -> str:

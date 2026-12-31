@@ -59,7 +59,6 @@ class Film(Base):
     certificate: Mapped[str | None]
     poster_url: Mapped[str | None]
     tmdb_id: Mapped[int | None] = mapped_column(unique=True)
-
     match_name: Mapped[str] = mapped_column(index=True)
     edition: Mapped[str | None]
 
@@ -79,10 +78,9 @@ class Showtime(Base):
     scraped_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), server_default=func.now()
     )
+    event: Mapped[str | None]
     cinema: Mapped["Cinema"] = relationship(lazy="raise")
     film: Mapped["Film"] = relationship(lazy="raise")
-
-    event: Mapped[str | None]
 
 
 class FilmAlias(Base):

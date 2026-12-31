@@ -1,11 +1,15 @@
+import logging
 from collections.abc import Sequence
 
 from sqlalchemy import func, select
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
-from showtime.models import Chain, Cinema, Film, Showtime
+from showtime.models import Chain, Cinema, Film, FilmAlias, Showtime
 from showtime.scrapers.base import ChainInfo, RawCinema, RawFilm, RawShowtime
+from showtime.titles import ParsedTitle, normalise_title
+
+log = logging.getLogger(__name__)
 
 
 def upsert_chain(session: Session, chain: ChainInfo) -> int:
@@ -57,22 +61,34 @@ def upsert_cinemas(
     return {row.external_id: row.id for row in result}
 
 
-def get_or_create_film(session: Session, raw: RawFilm) -> int:
-    """only fills NULL fields, never overwrites already filled data."""
-    # TODO: match on normalised title / film aliases
-    film = session.scalar(select(Film).where(Film.title == raw.title))
+def get_or_create_film(session: Session, chain_id: int, raw: RawFilm) -> int:
+    """
+    Find the film by alias, then by normalised title, else create it.
 
+    Only fills NULL fields, never overwrites existing data.
+    """
+    parsed = normalise_title(raw.title)
+    film = session.scalar(
+        select(Film)
+        .join(FilmAlias, FilmAlias.film_id == Film.id)
+        .where(FilmAlias.chain_id == chain_id, FilmAlias.raw_title == raw.title)
+    )
     if film is None:
-        film = Film(
-            title=raw.title,
-            year=raw.year,
-            runtime_minutes=raw.runtime_minutes,
-            certificate=raw.certificate,
-            poster_url=raw.poster_url,
+        film = _match_film(session, parsed)
+        if film is None:
+            film = Film(
+                title=parsed.title,
+                match_name=parsed.name,
+            )
+            session.add(film)
+            session.flush()
+
+        alias = FilmAlias(
+            film_id=film.id,
+            chain_id=chain_id,
+            raw_title=raw.title,
         )
-        session.add(film)
-        session.flush()
-        return film.id
+        session.add(alias)
 
     if film.year is None:
         film.year = raw.year
@@ -82,9 +98,23 @@ def get_or_create_film(session: Session, raw: RawFilm) -> int:
         film.certificate = raw.certificate
     if film.poster_url is None:
         film.poster_url = raw.poster_url
+    if film.edition is None:
+        film.edition = parsed.edition
 
     session.flush()
     return film.id
+
+
+def _match_film(session: Session, parsed: ParsedTitle) -> Film | None:
+    films = session.scalars(select(Film).where(Film.match_name == parsed.name)).all()
+    exact = [f for f in films if f.edition == parsed.edition]
+    compatible = [f for f in films if f.edition is None or parsed.edition is None]
+    matches = exact or compatible
+    if len(matches) == 1:
+        return matches[0]
+    if len(matches) > 1:
+        log.warning("%r matches several films, creating a new one", parsed.title)
+    return None
 
 
 def upsert_showtimes(
@@ -94,8 +124,12 @@ def upsert_showtimes(
     if not showtimes:
         return 0
 
-    films = {s.film for s in showtimes}
-    film_to_id = {film: get_or_create_film(session, film) for film in films}
+    chain_id = session.execute(
+        select(Cinema.chain_id).where(Cinema.id == cinema_id)
+    ).scalar_one()
+
+    films = dict.fromkeys(s.film for s in showtimes)
+    film_to_id = {film: get_or_create_film(session, chain_id, film) for film in films}
 
     rows = [
         {
@@ -106,6 +140,7 @@ def upsert_showtimes(
             "formats": list(s.formats),
             "screen": s.screen,
             "booking_url": s.booking_url,
+            "event": normalise_title(s.film.title).event,
         }
         for s in showtimes
     ]
@@ -120,6 +155,7 @@ def upsert_showtimes(
             "screen": stmt.excluded.screen,
             "booking_url": stmt.excluded.booking_url,
             "scraped_at": func.now(),
+            "event": stmt.excluded.event,
         },
     )
 
