@@ -1,5 +1,3 @@
-from datetime import datetime
-from json import JSONDecodeError
 from typing import Any
 
 import httpx
@@ -10,9 +8,10 @@ from showtime.scrapers.base import (
     RawFilm,
     RawShowtime,
     ScraperError,
+    map_formats,
 )
 from showtime.scrapers.http import SHAPE_ERRORS, HttpScraper
-from showtime.timeutil import LONDON
+from showtime.timeutil import parse_london_time
 
 BASE_URL = "https://www.myvue.com"
 CINEMAS_PATH = "/api/microservice/showings/cinemas"
@@ -43,14 +42,14 @@ class VueClient(HttpScraper):
         try:
             return parse_cinemas(self._get(CINEMAS_PATH))
         except SHAPE_ERRORS as e:
-            raise ScraperError("Vue: unexpected response shape") from e
+            raise ScraperError(f"{self.name}: unexpected response shape") from e
 
     def fetch_showtimes(self, cinema_external_id: str) -> list[RawShowtime]:
         try:
             path = f"{CINEMAS_PATH}/{cinema_external_id}/films"
             return parse_showtimes(self._get(path, params={"includesSession": "true"}))
         except SHAPE_ERRORS as e:
-            raise ScraperError("Vue: unexpected response shape") from e
+            raise ScraperError(f"{self.name}: unexpected response shape") from e
 
     def _get(self, path: str, params: dict[str, str] | None = None) -> dict[str, Any]:
         if self._token is None:
@@ -61,17 +60,13 @@ class VueClient(HttpScraper):
             response = self._send(path, params)
         self._check_status(response, path)
 
-        try:
-            body: dict[str, Any] = response.json()
-        except JSONDecodeError as e:
-            raise ScraperError(f"Vue: expected JSON from {path}.") from e
-
+        body = self._decode_json(response, path)
         if not isinstance(body, dict):
-            raise ScraperError(f"Vue: JSON from {path} is not a dict.")
+            raise ScraperError(f"{self.name}: JSON from {path} is not a dict")
 
         if body.get("responseCode") != 0:
             raise ScraperError(
-                f"Vue: {body.get('responseCode')}: {body.get('errorMessage')}"
+                f"{self.name}: {body.get('responseCode')}: {body.get('errorMessage')}"
             )
         return body
 
@@ -81,7 +76,7 @@ class VueClient(HttpScraper):
         token = self._http.cookies.get("microservicesToken")
         if token is None:
             raise ScraperError(
-                "Vue: homepage response had no microservicesToken cookie"
+                f"{self.name}: homepage response had no microservicesToken cookie"
             )
         return token
 
@@ -97,8 +92,8 @@ def parse_cinemas(data: dict[str, Any]) -> list[RawCinema]:
             name=cinema["fullName"],
             city=cinema["cinemaName"],
         )
-        for flat_cinemas in data["result"]
-        for cinema in flat_cinemas["cinemas"]
+        for group in data["result"]
+        for cinema in group["cinemas"]
     ]
 
 
@@ -107,8 +102,8 @@ def parse_showtimes(data: dict[str, Any]) -> list[RawShowtime]:
         RawShowtime(
             film=_parse_film(film_data),
             external_id=showing["sessionId"],
-            starts_at=_parse_time(showing["startTime"]),
-            formats=_formats(showing),
+            starts_at=parse_london_time(showing["startTime"]),
+            formats=map_formats((a["value"] for a in showing["attributes"]), _FORMATS),
             screen=showing["screenName"],
             booking_url=BASE_URL + showing["bookingUrl"],
         )
@@ -125,15 +120,6 @@ def _parse_film(data: dict[str, Any]) -> RawFilm:
         certificate=_certificate(data["certificate"]["name"]),
         poster_url=data["posterImageSrc"],
     )
-
-
-def _parse_time(value: str) -> datetime:
-    return datetime.fromisoformat(value).replace(tzinfo=LONDON)
-
-
-def _formats(showtime: dict[str, Any]) -> tuple[Format, ...]:
-    formats = (_FORMATS.get(a["value"]) for a in showtime.get("attributes", []))
-    return tuple(dict.fromkeys(f for f in formats if f is not None))
 
 
 def _runtime(film: dict[str, Any]) -> int | None:

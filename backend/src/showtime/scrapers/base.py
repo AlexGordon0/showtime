@@ -1,3 +1,4 @@
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass
 from datetime import datetime
 from enum import StrEnum
@@ -37,6 +38,14 @@ class Format(StrEnum):
     OVER_18 = "over-18"
     EPIC = "epic"
     IMAX = "imax"
+
+
+def map_formats(
+    values: Iterable[str], mapping: Mapping[str, Format]
+) -> tuple[Format, ...]:
+    """Map a chain's own labels to Formats, skipping unknown labels and repeats."""
+    formats = (mapping.get(value) for value in values)
+    return tuple(dict.fromkeys(f for f in formats if f is not None))
 
 
 @dataclass(frozen=True, kw_only=True)

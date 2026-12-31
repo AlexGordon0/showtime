@@ -1,6 +1,6 @@
 import json
+from collections.abc import Iterable
 from datetime import datetime, timedelta
-from json import JSONDecodeError
 from typing import Any
 
 import httpx
@@ -11,9 +11,10 @@ from showtime.scrapers.base import (
     RawFilm,
     RawShowtime,
     ScraperError,
+    map_formats,
 )
 from showtime.scrapers.http import SHAPE_ERRORS, HttpScraper
-from showtime.timeutil import LONDON
+from showtime.timeutil import LONDON, parse_london_time
 
 BASE_URL = "https://www.everymancinema.com"
 CINEMAS_PATH = "/page-data/sq/d/2379724323.json"
@@ -42,7 +43,7 @@ class EverymanClient(HttpScraper):
         try:
             return parse_cinemas(self._get(CINEMAS_PATH))
         except SHAPE_ERRORS as e:
-            raise ScraperError("Everyman: unexpected response shape") from e
+            raise ScraperError(f"{self.name}: unexpected response shape") from e
 
     def fetch_showtimes(self, cinema_external_id: str) -> list[RawShowtime]:
         try:
@@ -60,33 +61,30 @@ class EverymanClient(HttpScraper):
                     "to": f"{today + timedelta(days=365)}T00:00:00",
                 },
             )
-            film_ids = schedule[cinema_external_id]["schedule"]
-            new_ids = [film_id for film_id in film_ids if film_id not in self._films]
-            if new_ids:
-                films = parse_films(
-                    self._get(
-                        FILMS_PATH,
-                        params={"ids": new_ids},
-                    )
-                )
-                missing = set(new_ids) - films.keys()
-                if missing:
-                    raise ScraperError(
-                        f"Everyman: no details for films {', '.join(sorted(missing))}"
-                    )
-                self._films.update(films)
-
+            self._fetch_new_films(schedule[cinema_external_id]["schedule"])
             return parse_showtimes(schedule, self._films)
         except SHAPE_ERRORS as e:
-            raise ScraperError("Everyman: unexpected response shape") from e
+            raise ScraperError(f"{self.name}: unexpected response shape") from e
+
+    def _fetch_new_films(self, film_ids: Iterable[str]) -> None:
+        """Fetch details for the films that earlier cinemas haven't already needed."""
+        new_ids = [film_id for film_id in film_ids if film_id not in self._films]
+        if not new_ids:
+            return
+
+        films = parse_films(self._get(FILMS_PATH, params={"ids": new_ids}))
+        # Unknown ids are left out of the response without an error.
+        missing = set(new_ids) - films.keys()
+        if missing:
+            raise ScraperError(
+                f"{self.name}: no details for films {', '.join(sorted(missing))}"
+            )
+        self._films.update(films)
 
     def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
         response = self._request(path, params=params)
         self._check_status(response, path)
-        try:
-            return response.json()
-        except JSONDecodeError as e:
-            raise ScraperError(f"Everyman: expected JSON from {path}.") from e
+        return self._decode_json(response, path)
 
 
 def parse_cinemas(data: dict[str, Any]) -> list[RawCinema]:
@@ -122,10 +120,8 @@ def parse_showtimes(
         RawShowtime(
             film=films[film_id],
             external_id=_uuid(showtime),
-            starts_at=datetime.fromisoformat(showtime["startsAt"]).replace(
-                tzinfo=LONDON
-            ),
-            formats=_formats(showtime),
+            starts_at=parse_london_time(showtime["startsAt"]),
+            formats=map_formats(showtime["tags"], _FORMATS),
             screen=_screen(showtime),
             booking_url=_booking_url(showtime),
         )
@@ -143,11 +139,6 @@ def _runtime(film: dict[str, Any]) -> int | None:
 def _uuid(showtime: dict[str, Any]) -> str:
     booking_url = _booking_url(showtime)
     return booking_url.split("/")[-1]
-
-
-def _formats(showtime: dict[str, Any]) -> tuple[Format, ...]:
-    formats = (_FORMATS.get(tag) for tag in showtime.get("tags", []))
-    return tuple(dict.fromkeys(f for f in formats if f is not None))
 
 
 def _screen(showtime: dict[str, Any]) -> str | None:

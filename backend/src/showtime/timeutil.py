@@ -4,6 +4,11 @@ from zoneinfo import ZoneInfo
 LONDON = ZoneInfo("Europe/London")
 
 
+def parse_london_time(value: str) -> dt.datetime:
+    """Parse an ISO time that has no UTC offset as UK local time."""
+    return dt.datetime.fromisoformat(value).replace(tzinfo=LONDON)
+
+
 def london_day_range(
     day: dt.date | None, after: dt.time | None, before: dt.time | None
 ) -> tuple[dt.datetime, dt.datetime]:

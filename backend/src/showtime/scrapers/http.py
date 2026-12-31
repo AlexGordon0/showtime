@@ -1,4 +1,5 @@
 import time
+from json import JSONDecodeError
 from typing import Any, Self
 
 import httpx
@@ -52,3 +53,9 @@ class HttpScraper:
             response.raise_for_status()
         except httpx.HTTPStatusError as e:
             raise ScraperError(f"{self.name}: request to {path} failed: {e}") from e
+
+    def _decode_json(self, response: httpx.Response, path: str) -> Any:
+        try:
+            return response.json()
+        except JSONDecodeError as e:
+            raise ScraperError(f"{self.name}: expected JSON from {path}") from e

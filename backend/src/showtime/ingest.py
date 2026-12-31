@@ -78,7 +78,7 @@ def get_or_create_film(session: Session, chain_id: int, raw: RawFilm) -> int:
         if film is None:
             film = Film(
                 title=parsed.title,
-                match_name=parsed.name,
+                match_name=parsed.match_name,
             )
             session.add(film)
             session.flush()
@@ -106,7 +106,9 @@ def get_or_create_film(session: Session, chain_id: int, raw: RawFilm) -> int:
 
 
 def _match_film(session: Session, parsed: ParsedTitle) -> Film | None:
-    films = session.scalars(select(Film).where(Film.match_name == parsed.name)).all()
+    films = session.scalars(
+        select(Film).where(Film.match_name == parsed.match_name)
+    ).all()
     exact = [f for f in films if f.edition == parsed.edition]
     compatible = [f for f in films if f.edition is None or parsed.edition is None]
     matches = exact or compatible
