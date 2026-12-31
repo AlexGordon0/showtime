@@ -6,7 +6,13 @@ _ANNIVERSARY = re.compile(r"\s*\([^()]*\banniversary\b[^()]*\)", re.IGNORECASE)
 _YEAR = re.compile(r"\s*\((\d{4})\)$")
 _SEASON = re.compile(r"\s+(\d{4})[-/](\d{2})(?=:)")
 
-_EVENT_PREFIXES = ("Throwback:", "Toddler Club:", "Members' Preview:")
+_EVENT_PREFIXES = (
+    "Throwback:",
+    "Toddler Club:",
+    "Members' Preview:",
+    "After Dark:",
+    "Relaxed Screening:",
+)
 
 _SERIES = {
     "NT Live:": "National Theatre Live:",

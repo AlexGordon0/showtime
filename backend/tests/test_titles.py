@@ -36,6 +36,22 @@ from showtime.titles import normalise_title
             None,
             "Toddler Club",
         ),
+        ("After Dark: Fargo", "fargo", None, "After Dark"),
+        # Only the first colon ends the event.
+        (
+            "Relaxed Screening: Avengers: Doomsday",
+            "avengers doomsday",
+            None,
+            "Relaxed Screening",
+        ),
+        # Series that look like events, but are part of the title
+        ("Exhibition On Screen: Monet", "exhibition on screen monet", None, None),
+        (
+            "Moving Pictures: Never Turn Back",
+            "moving pictures never turn back",
+            None,
+            None,
+        ),
         # An event and an anniversary together
         (
             "Throwback: Hairspray (20th Anniversary)",
