@@ -143,7 +143,7 @@ export interface components {
          * Format
          * @enum {string}
          */
-        Format: "3d" | "subtitled" | "audio-described" | "autism-friendly" | "over-18";
+        Format: "3d" | "subtitled" | "audio-described" | "autism-friendly" | "over-18" | "epic" | "imax";
         /** HTTPValidationError */
         HTTPValidationError: {
             /** Detail */

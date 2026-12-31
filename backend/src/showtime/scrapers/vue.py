@@ -5,6 +5,7 @@ from typing import Any
 import httpx
 
 from showtime.scrapers.base import (
+    Format,
     RawCinema,
     RawFilm,
     RawShowtime,
@@ -15,6 +16,18 @@ from showtime.timeutil import LONDON
 
 BASE_URL = "https://www.myvue.com"
 CINEMAS_PATH = "/api/microservice/showings/cinemas"
+
+_FORMATS: dict[str, Format] = {
+    "3d": Format.THREE_D,
+    "open-captioned": Format.SUBTITLED,
+    "subtitled": Format.SUBTITLED,
+    "audio": Format.AUDIO_DESCRIBED,
+    "atf": Format.AUTISM_FRIENDLY,
+    "eighteen": Format.OVER_18,
+    "epic": Format.EPIC,
+    "imax": Format.IMAX,
+    "imax1431": Format.IMAX,
+}
 
 
 class VueClient(HttpScraper):
@@ -95,6 +108,7 @@ def parse_showtimes(data: dict[str, Any]) -> list[RawShowtime]:
             film=_parse_film(film_data),
             external_id=showing["sessionId"],
             starts_at=_parse_time(showing["startTime"]),
+            formats=_formats(showing),
             screen=showing["screenName"],
             booking_url=BASE_URL + showing["bookingUrl"],
         )
@@ -115,6 +129,11 @@ def _parse_film(data: dict[str, Any]) -> RawFilm:
 
 def _parse_time(value: str) -> datetime:
     return datetime.fromisoformat(value).replace(tzinfo=LONDON)
+
+
+def _formats(showtime: dict[str, Any]) -> tuple[Format, ...]:
+    formats = (_FORMATS.get(a["value"]) for a in showtime.get("attributes", []))
+    return tuple(dict.fromkeys(f for f in formats if f is not None))
 
 
 def _runtime(film: dict[str, Any]) -> int | None:

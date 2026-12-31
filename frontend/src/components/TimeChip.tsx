@@ -3,10 +3,12 @@ import { formatTime } from "../lib/time";
 
 const FORMAT_LABELS: Record<Format, string> = {
   "3d": "3D",
-  subtitled: "Subtitled",
+  "subtitled": "Subtitled",
   "audio-described": "AD",
   "autism-friendly": "Autism friendly",
   "over-18": "18+",
+  "epic": "EPIC",
+  "imax": "IMAX",
 };
 
 export function TimeChip({ showtime: s }: { showtime: Showtime }) {

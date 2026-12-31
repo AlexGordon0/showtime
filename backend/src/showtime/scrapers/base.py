@@ -35,6 +35,8 @@ class Format(StrEnum):
     AUDIO_DESCRIBED = "audio-described"
     AUTISM_FRIENDLY = "autism-friendly"
     OVER_18 = "over-18"
+    EPIC = "epic"
+    IMAX = "imax"
 
 
 @dataclass(frozen=True, kw_only=True)

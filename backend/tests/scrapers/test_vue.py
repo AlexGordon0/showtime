@@ -1,8 +1,12 @@
 import json
+from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
+from typing import Any
 
-from showtime.scrapers.base import RawCinema, RawFilm, RawShowtime
+import pytest
+
+from showtime.scrapers.base import Format, RawCinema, RawFilm, RawShowtime
 from showtime.scrapers.vue import (
     _certificate,
     _parse_film,
@@ -108,6 +112,7 @@ throwaway_showings_json = {
                             "startTime": "2026-07-15T19:30:00",
                             "bookingUrl": "/book-tickets/x",
                             "screenName": "Screen 10",
+                            "attributes": [],
                         }
                     ]
                 }
@@ -149,3 +154,72 @@ def test_film_title_whitespace_is_stripped() -> None:
         "posterImageSrc": "https://example.com/poster.jpg",
     }
     assert _parse_film(data).title == "Jumanji: Open World"
+
+
+def _one_session(*values: str, screen: str = "Screen 1") -> dict[str, Any]:
+    session = {
+        "sessionId": "100000",
+        "startTime": "2027-01-15T19:30:00",
+        "bookingUrl": "/book-tickets/x",
+        "screenName": screen,
+        "attributes": [{"value": value} for value in values],
+    }
+    film = {
+        "filmTitle": "Quibble",
+        "runningTime": 120,
+        "isDurationUnknown": False,
+        "certificate": {"name": "15"},
+        "posterImageSrc": "https://example.com/poster.jpg",
+        "showingGroups": [{"sessions": [session]}],
+    }
+    return {"result": [film]}
+
+
+@pytest.mark.parametrize(
+    ("value", "expected"),
+    [
+        ("3d", (Format.THREE_D,)),
+        ("open-captioned", (Format.SUBTITLED,)),
+        ("subtitled", (Format.SUBTITLED,)),
+        ("audio", (Format.AUDIO_DESCRIBED,)),
+        ("atf", (Format.AUTISM_FRIENDLY,)),
+        ("eighteen", (Format.OVER_18,)),
+        ("epic", (Format.EPIC,)),
+        ("imax", (Format.IMAX,)),
+        ("imax1431", (Format.IMAX,)),
+        # Sounds like a premium screen, but costs the same as a standard one.
+        ("infinity-vision", ()),
+        ("some-attribute-added-later", ()),
+    ],
+)
+def test_attributes_are_mapped_to_formats(
+    value: str, expected: tuple[Format, ...]
+) -> None:
+    [showtime] = parse_showtimes(_one_session(value))
+    assert showtime.formats == expected
+
+
+def test_attributes_meaning_the_same_format_are_not_repeated() -> None:
+    # Every 1.43:1 session at Manchester Printworks has both.
+    [showtime] = parse_showtimes(_one_session("imax", "imax1431"))
+    assert showtime.formats == (Format.IMAX,)
+
+
+def test_epic_comes_from_the_attribute_not_the_screen_name() -> None:
+    # Vue shows some live broadcasts on an EPIC screen without selling them as EPIC.
+    [showtime] = parse_showtimes(_one_session("event", screen="EPIC"))
+    assert showtime.formats == ()
+
+
+def test_formats_in_real_data() -> None:
+    assert Counter(f for s in SHOWTIMES for f in s.formats) == {
+        Format.AUDIO_DESCRIBED: 34,
+        Format.THREE_D: 9,
+        Format.SUBTITLED: 4,
+        Format.OVER_18: 4,
+        Format.AUTISM_FRIENDLY: 1,
+    }
+
+
+def test_session_can_have_several_formats() -> None:
+    assert set(_session("141347").formats) == {Format.AUDIO_DESCRIBED, Format.OVER_18}

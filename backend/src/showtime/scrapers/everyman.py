@@ -20,7 +20,7 @@ CINEMAS_PATH = "/page-data/sq/d/2379724323.json"
 FILMS_PATH = "/api/gatsby-source-boxofficeapi/movies"
 SCHEDULE_PATH = "/api/gatsby-source-boxofficeapi/schedule"
 
-_TAG_FORMATS: dict[str, Format] = {
+_FORMATS: dict[str, Format] = {
     "Format.Projection.3d": Format.THREE_D,
     "Showtime.Accessibility.ClosedCaption": Format.SUBTITLED,
     "Showtime.Accessibility.Subtitled": Format.SUBTITLED,
@@ -146,7 +146,7 @@ def _uuid(showtime: dict[str, Any]) -> str:
 
 
 def _formats(showtime: dict[str, Any]) -> tuple[Format, ...]:
-    formats = (_TAG_FORMATS.get(tag) for tag in showtime.get("tags", []))
+    formats = (_FORMATS.get(tag) for tag in showtime.get("tags", []))
     return tuple(dict.fromkeys(f for f in formats if f is not None))
 
 
