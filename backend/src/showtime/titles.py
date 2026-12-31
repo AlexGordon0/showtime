@@ -23,7 +23,13 @@ _SERIES = {
 
 @dataclass(frozen=True, kw_only=True)
 class ParsedTitle:
-    name: str
+    """A chain's film title, split into parts.
+
+    `title` is for display: the original with only the event removed.
+    `match_name` is for comparing: the same film gets the same one at every chain.
+    """
+
+    match_name: str
     title: str
     edition: str | None
     event: str | None
@@ -52,8 +58,9 @@ def normalise_title(raw: str) -> ParsedTitle:
         if name.startswith(short):
             name = full + name.removeprefix(short)
 
-    name = _fold(name)
-    return ParsedTitle(name=name, title=title, edition=edition, event=event)
+    return ParsedTitle(
+        match_name=_fold(name), title=title, edition=edition, event=event
+    )
 
 
 def _fold(text: str) -> str:

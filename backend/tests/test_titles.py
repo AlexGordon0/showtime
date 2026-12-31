@@ -65,7 +65,7 @@ def test_title_is_split_into_parts(
     raw: str, name: str, edition: str | None, event: str | None
 ) -> None:
     parsed = normalise_title(raw)
-    assert (parsed.name, parsed.edition, parsed.event) == (name, edition, event)
+    assert (parsed.match_name, parsed.edition, parsed.event) == (name, edition, event)
 
 
 @pytest.mark.parametrize(
@@ -110,7 +110,7 @@ def test_display_title_is_the_original_without_its_event(raw: str, title: str) -
     ],
 )
 def test_same_film_gets_the_same_name(a: str, b: str) -> None:
-    assert normalise_title(a).name == normalise_title(b).name
+    assert normalise_title(a).match_name == normalise_title(b).match_name
 
 
 @pytest.mark.parametrize(
@@ -127,13 +127,13 @@ def test_same_film_gets_the_same_name(a: str, b: str) -> None:
     ],
 )
 def test_different_films_get_different_names(a: str, b: str) -> None:
-    assert normalise_title(a).name != normalise_title(b).name
+    assert normalise_title(a).match_name != normalise_title(b).match_name
 
 
 def test_seasons_of_the_same_production_differ_only_by_edition() -> None:
     old = normalise_title("RBO Cinema Season 2025-26: The Nutcracker")
     new = normalise_title("RBO Cinema Season 2026-27: The Nutcracker")
-    assert old.name == new.name
+    assert old.match_name == new.match_name
     assert (old.edition, new.edition) == ("2025-26", "2026-27")
 
 
@@ -150,4 +150,4 @@ def test_seasons_of_the_same_production_differ_only_by_edition() -> None:
 )
 def test_numbers_that_belong_to_the_title_are_kept(raw: str, name: str) -> None:
     parsed = normalise_title(raw)
-    assert (parsed.name, parsed.edition, parsed.event) == (name, None, None)
+    assert (parsed.match_name, parsed.edition, parsed.event) == (name, None, None)
