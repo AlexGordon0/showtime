@@ -118,7 +118,7 @@ def _parse_time(value: str) -> datetime:
 
 
 def _runtime(film: dict[str, Any]) -> int | None:
-    return film["runningTime"] if not film["isDurationUnknown"] else None
+    return None if film["isDurationUnknown"] else film["runningTime"] or None
 
 
 def _certificate(name: str | None) -> str | None:
