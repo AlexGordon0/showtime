@@ -388,6 +388,7 @@ def test_response_shape(client: TestClient, session: Session) -> None:
         "id": body["id"],
         "starts_at": body["starts_at"],
         "formats": ["3d"],
+        "event": None,
         "screen": "Screen 7",
         "booking_url": "https://example.com/book/1",
         "cinema": {
@@ -407,6 +408,31 @@ def test_response_shape(client: TestClient, session: Session) -> None:
             "certificate": "12A",
         },
     }
+
+
+def test_event_belongs_to_the_showtime_not_the_film(
+    client: TestClient, session: Session
+) -> None:
+    cinema = make_cinemas(session, "c1")["c1"]
+    titles = (PREFIX + "Main", f"After Dark: {PREFIX}Main")
+    upsert_showtimes(
+        session,
+        cinema,
+        [
+            RawShowtime(
+                film=RawFilm(title=title),
+                external_id=f"event-{hour}",
+                starts_at=at(2030, 1, 15, hour),
+            )
+            for hour, title in zip((18, 23), titles, strict=True)
+        ],
+    )
+
+    normal, late = client.get("/showtimes", params={"date": DAY}).json()
+
+    assert normal["event"] is None
+    assert late["event"] == "After Dark"
+    assert late["film"] == normal["film"]
 
 
 def test_starts_at_is_an_unambiguous_instant(

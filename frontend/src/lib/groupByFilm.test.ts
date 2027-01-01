@@ -36,6 +36,7 @@ function makeShowtime(overrides: Partial<Showtime> = {}): Showtime {
     id: nextId++,
     starts_at: "2026-12-15T18:00:00Z",
     formats: [],
+    event: null,
     screen: null,
     booking_url: null,
     cinema: cinemaX,

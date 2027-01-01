@@ -17,6 +17,14 @@ export function TimeChip({ showtime: s }: { showtime: Showtime }) {
   const base =
     "inline-flex items-center gap-1 rounded border px-2 py-1 text-sm tabular-nums";
 
+  const event = s.formats.includes("autism-friendly") ? null : s.event;
+
+  const eventBadge = event != null && (
+    <span className="rounded bg-amber-100 px-1 text-xs text-amber-900">
+      {event}
+    </span>
+  );
+
   const badges = s.formats.map((f) => (
     <span key={f} className="rounded bg-slate-200 px-1 text-xs text-slate-700">
       {FORMAT_LABELS[f]}
@@ -27,6 +35,7 @@ export function TimeChip({ showtime: s }: { showtime: Showtime }) {
     return (
       <span className={`${base} border-dashed border-slate-300 text-slate-400`}>
         {time}
+        {eventBadge}
         {badges}
       </span>
     );
@@ -41,6 +50,7 @@ export function TimeChip({ showtime: s }: { showtime: Showtime }) {
       title={s.screen ?? undefined}
     >
       {time}
+      {eventBadge}
       {badges}
     </a>
   );

@@ -53,6 +53,7 @@ class ShowtimeOut(OrmModel):
     id: int
     starts_at: datetime
     formats: list[Format]
+    event: str | None
     screen: str | None
     booking_url: str | None
     cinema: CinemaRef

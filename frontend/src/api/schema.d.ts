@@ -160,6 +160,8 @@ export interface components {
             starts_at: string;
             /** Formats */
             formats: components["schemas"]["Format"][];
+            /** Event */
+            event: string | null;
             /** Screen */
             screen: string | null;
             /** Booking Url */
@@ -192,9 +194,9 @@ export interface operations {
     list_showtimes_showtimes_get: {
         parameters: {
             query?: {
-                date?: string | null;
                 cinema_id?: number[] | null;
                 film_id?: number | null;
+                date?: string | null;
                 after?: string | null;
                 before?: string | null;
             };
