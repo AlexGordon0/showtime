@@ -4,17 +4,27 @@ import { todayInLondon } from "./lib/time";
 import { DatePicker } from "./components/DatePicker";
 import { CinemaPicker } from "./components/CinemaPicker";
 import { ShowtimeList } from "./components/ShowtimeList";
+import { loadCinemaIds, saveCinemaIds } from "./lib/selectedCinemas";
 
 function App() {
   const cinemas = useCinemas();
 
   const [date, setDate] = useState(todayInLondon);
-  const [cinemaIds, setCinemaIds] = useState<number[]>([]);
+  const [cinemaIds, setCinemaIds] = useState(loadCinemaIds);
+
+  function changeCinemas(ids: number[]) {
+    setCinemaIds(ids);
+    saveCinemaIds(ids);
+  }
 
   if (cinemas.isPending)
     return <p className="p-4 text-slate-500">Loading...</p>;
   if (cinemas.isError)
     return <p className="p-4 text-red-700">Couldn't load cinemas.</p>;
+
+  // Saved ids can outlive the cinema they refer to.
+  const knownIds = new Set(cinemas.data.map((c) => c.id));
+  const selectedIds = cinemaIds.filter((id) => knownIds.has(id));
 
   return (
     <main className="mx-auto max-w-5xl p-4">
@@ -24,11 +34,11 @@ function App() {
           <DatePicker value={date} onChange={setDate} />
           <CinemaPicker
             cinemas={cinemas.data}
-            selected={cinemaIds}
-            onChange={setCinemaIds}
+            selected={selectedIds}
+            onChange={changeCinemas}
           />
         </aside>
-        <ShowtimeList date={date} cinemaIds={cinemaIds} />
+        <ShowtimeList date={date} cinemaIds={selectedIds} />
       </div>
     </main>
   );
