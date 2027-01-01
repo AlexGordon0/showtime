@@ -336,6 +336,24 @@ def test_before_not_later_than_after_is_422(client: TestClient) -> None:
         assert response.status_code == 422
 
 
+def test_time_with_timezone_is_422(client: TestClient) -> None:
+    # Mixed with a plain time, this used to crash when the two were compared.
+    for params in ({"after": "18:00Z"}, {"after": "18:00Z", "before": "20:00"}):
+        response = client.get("/showtimes", params={"date": DAY, **params})
+        assert response.status_code == 422
+
+
+def test_date_without_a_next_day_is_422(client: TestClient) -> None:
+    # The end of the range is the next midnight, which Python can't represent.
+    assert client.get("/showtimes", params={"date": "9999-12-31"}).status_code == 422
+
+
+def test_id_too_large_for_the_database_is_422(client: TestClient) -> None:
+    for name in ("cinema_id", "film_id"):
+        response = client.get("/showtimes", params={"date": DAY, name: 2**31})
+        assert response.status_code == 422
+
+
 # --- response ---------------------------------------------------------------
 
 

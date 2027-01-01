@@ -222,6 +222,18 @@ def test_before_not_later_than_after_is_422(client: TestClient) -> None:
     assert response.status_code == 422
 
 
+def test_time_with_timezone_is_422(client: TestClient) -> None:
+    # Mixed with a plain time, this used to crash when the two were compared.
+    for params in ({"after": "18:00Z"}, {"after": "18:00Z", "before": "20:00"}):
+        response = client.get("/films", params={"date": "2030-01-15", **params})
+        assert response.status_code == 422
+
+
+def test_date_without_a_next_day_is_422(client: TestClient) -> None:
+    # The end of the range is the next midnight, which Python can't represent.
+    assert client.get("/films", params={"date": "9999-12-31"}).status_code == 422
+
+
 # --- response ---------------------------------------------------------------
 
 
