@@ -7,6 +7,11 @@ type FilmEntry = {
   film: Showtime["film"];
   cinemasById: Map<number, CinemaGroup>;
 };
+
+export function compareFilms(a: Showtime["film"], b: Showtime["film"]): number {
+  return a.title.localeCompare(b.title, "en-GB") || a.id - b.id;
+}
+
 export function groupByFilm(showtimes: Showtime[]): FilmGroup[] {
   const filmMap = new Map<number, FilmEntry>();
 
@@ -43,9 +48,5 @@ export function groupByFilm(showtimes: Showtime[]): FilmGroup[] {
       film,
       cinemas: [...cinemasById.values()],
     }))
-    .sort(
-      (a, b) =>
-        a.film.title.localeCompare(b.film.title, "en-GB") ||
-        a.film.id - b.film.id,
-    );
+    .sort((a, b) => compareFilms(a.film, b.film));
 }
