@@ -91,3 +91,21 @@ class FilmAlias(Base):
     film_id: Mapped[int] = mapped_column(ForeignKey("films.id", ondelete="CASCADE"))
     chain_id: Mapped[int] = mapped_column(ForeignKey("chains.id"))
     raw_title: Mapped[str]
+
+
+class ScrapeRun(Base):
+    """One run of a chain's scraper. `finished_at` stays NULL if it crashed."""
+
+    __tablename__ = "scrape_runs"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    chain_id: Mapped[int] = mapped_column(ForeignKey("chains.id"))
+    started_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), server_default=func.now()
+    )
+    finished_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    is_full: Mapped[bool]
+    cinemas_scraped: Mapped[int | None]
+    failed_cinemas: Mapped[list[str] | None] = mapped_column(ARRAY(String))
+    showtimes: Mapped[int | None]
+    error: Mapped[str | None]

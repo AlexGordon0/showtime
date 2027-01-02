@@ -8,4 +8,5 @@ def test_models_register_expected_tables() -> None:
         "films",
         "showtimes",
         "film_aliases",
+        "scrape_runs",
     }
