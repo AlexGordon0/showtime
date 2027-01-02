@@ -1,5 +1,7 @@
 import { useShowtimes } from "../api/queries";
+import { useNow } from "../hooks/useNow";
 import { groupByFilm } from "../lib/groupByFilm";
+import { upcoming } from "../lib/upcoming";
 import { FilmCard } from "./FilmCard";
 
 // constant taken from .limit(2000) in backend/src/showtime/api/showtimes.py
@@ -9,6 +11,7 @@ type Props = { date: string; cinemaIds: number[] };
 
 export function ShowtimeList({ date, cinemaIds }: Props) {
   const showtimes = useShowtimes(date, cinemaIds);
+  const now = useNow();
 
   if (cinemaIds.length === 0)
     return <p className="text-slate-500">Pick at least one cinema.</p>;
@@ -29,7 +32,8 @@ export function ShowtimeList({ date, cinemaIds }: Props) {
   if (showtimes.data.length === 0)
     return <p className="text-slate-500">No showings on this date.</p>;
 
-  const groups = groupByFilm(showtimes.data);
+  const visible = upcoming(showtimes.data, now);
+  const groups = groupByFilm(visible);
 
   return (
     <section
@@ -40,6 +44,9 @@ export function ShowtimeList({ date, cinemaIds }: Props) {
           Only the first {SHOWTIME_LIMIT} showings are shown. Select fewer
           cinemas.
         </p>
+      )}
+      {visible.length === 0 && (
+        <p className="text-slate-500">No more showings on this date.</p>
       )}
       {groups.map((group) => (
         <FilmCard key={group.film.id} group={group} />
