@@ -1,8 +1,12 @@
+import { useState } from "react";
 import { useShowtimes } from "../api/queries";
 import { useNow } from "../hooks/useNow";
 import { groupByFilm } from "../lib/groupByFilm";
+import { groupByCinema } from "../lib/groupByCinema";
 import { upcoming } from "../lib/upcoming";
 import { FilmCard } from "./FilmCard";
+import { CinemaCard } from "./CinemaCard";
+import { ViewSwitch, type View } from "./ViewSwitch";
 
 // constant taken from .limit(2000) in backend/src/showtime/api/showtimes.py
 const SHOWTIME_LIMIT = 2000;
@@ -12,6 +16,7 @@ type Props = { date: string; cinemaIds: number[] };
 export function ShowtimeList({ date, cinemaIds }: Props) {
   const showtimes = useShowtimes(date, cinemaIds);
   const now = useNow();
+  const [view, setView] = useState<View>("film");
 
   if (cinemaIds.length === 0)
     return <p className="text-slate-500">Pick at least one cinema.</p>;
@@ -33,7 +38,6 @@ export function ShowtimeList({ date, cinemaIds }: Props) {
     return <p className="text-slate-500">No showings on this date.</p>;
 
   const visible = upcoming(showtimes.data, now);
-  const groups = groupByFilm(visible);
 
   return (
     <section
@@ -45,12 +49,18 @@ export function ShowtimeList({ date, cinemaIds }: Props) {
           cinemas.
         </p>
       )}
-      {visible.length === 0 && (
+      {visible.length === 0 ? (
         <p className="text-slate-500">No more showings on this date.</p>
+      ) : (
+        <ViewSwitch value={view} onChange={setView} />
       )}
-      {groups.map((group) => (
-        <FilmCard key={group.film.id} group={group} />
-      ))}
+      {view === "film"
+        ? groupByFilm(visible).map((group) => (
+            <FilmCard key={group.film.id} group={group} />
+          ))
+        : groupByCinema(visible).map((listing) => (
+            <CinemaCard key={listing.cinema.id} listing={listing} />
+          ))}
     </section>
   );
 }

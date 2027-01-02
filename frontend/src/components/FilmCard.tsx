@@ -1,16 +1,11 @@
 import type { FilmGroup } from "../lib/groupByFilm";
 import { TimeChip } from "./TimeChip";
-import { formatRuntime } from "../lib/time";
+import { filmMeta } from "../lib/filmMeta";
 
 type Props = { group: FilmGroup };
 
 export function FilmCard({ group: { film, cinemas } }: Props) {
-  const meta = [
-    film.certificate,
-    film.runtime_minutes != null ? formatRuntime(film.runtime_minutes) : null,
-  ]
-    .filter((x) => x != null)
-    .join(" · ");
+  const meta = filmMeta(film);
 
   return (
     <article className="rounded-lg border border-slate-200 bg-white p-4">
